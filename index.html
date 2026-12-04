@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Preventivo Matrimonio Giulia e Marco</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Mulish:wght@400;600;700&family=Cinzel:wght@500&family=Playfair+Display:ital,wght@0,500;1,500&family=Great+Vibes&family=Josefin+Sans:wght@300;400&family=Dancing+Script:wght@600&family=Parisienne&family=Montserrat:wght@300;600&family=Italiana&family=Bodoni+Moda:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
 <style>
 :root{
   /* Piano: lago al tramonto. Capitoli in colonna con barra fissa; ogni capitolo ha un oggetto da toccare (preventivo, mappe, tavoli). Tema unico chiaro, per scelta. */
@@ -41,7 +41,7 @@ nav a{display:inline-block;padding:15px 10px;color:#cddad6;text-decoration:none;
 nav a.on,nav a:hover{color:#fff;box-shadow:inset 0 -3px var(--gold)}
 </style>
 <nav aria-label="Capitoli" id="nav">
-<a href="#copertina">Copertina</a><a href="#concept">Concept</a><a href="#preventivo">Preventivo</a><a href="#menu">Menu</a><a href="#mappa">Mappa</a><a href="#tavoli">Tavoli</a><a href="#giornata">Regia</a><a href="#pagamenti">Pagamenti</a><a href="#note">Note</a>
+<a href="#copertina">Copertina</a><a href="#brief">Brief</a><a href="#concept">Concept</a><a href="#preventivo">Preventivo</a><a href="#fornitori">Fornitori</a><a href="#richieste">Richieste</a><a href="#menu">Menu</a><a href="#musica">Musica</a><a href="#mappa">Mappa</a><a href="#tavoli">Tavoli</a><a href="#inviti">Inviti</a><a href="#giornata">Regia</a><a href="#rischi">Rischi</a><a href="#pagamenti">Pagamenti</a><a href="#dashboard">Dashboard</a><a href="#note">Note</a>
 </nav>
 
 <style>
@@ -70,6 +70,7 @@ nav a.on,nav a:hover{color:#fff;box-shadow:inset 0 -3px var(--gold)}
 <button class="btn" type="button" id="fx-rice">Lancio del riso</button>
 <button class="btn" type="button" id="fx-lan">Lanterne</button>
 <button class="btn" type="button" id="fx-night" aria-pressed="false">Notte</button>
+<button class="btn" type="button" id="fx-rain" aria-pressed="false">Pioggia</button>
 </div>
 </div>
 <div class="wrap">
@@ -85,6 +86,29 @@ nav a.on,nav a:hover{color:#fff;box-shadow:inset 0 -3px var(--gold)}
 </div>
 </div>
 </section>
+
+<style>
+.two{display:grid;grid-template-columns:1fr;gap:26px}@media (min-width:860px){.two{grid-template-columns:1fr 1fr}}
+.box{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.box ul{margin:0;padding-left:18px;font-size:15px}.box li{margin-bottom:5px}
+.pri{display:grid;grid-template-columns:auto 1fr auto;gap:8px 12px;align-items:center;font-size:14.5px}
+.pri i{display:block;height:8px;border-radius:99px;background:var(--line);overflow:hidden}.pri i b{display:block;height:100%;background:var(--peony);border-radius:99px;animation:grow 1s both;transform-origin:left}
+@keyframes grow{from{transform:scaleX(.05)}to{transform:scaleX(1)}}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kv div{border-left:3px solid var(--gold);padding:2px 0 2px 12px}.kv b{display:block;font:600 24px/1.1 var(--display)}.kv span{font-size:13px;color:var(--soft)}
+</style>
+<section id="brief"><div class="wrap">
+<div class="eyebrow">Il brief</div>
+<h2>Cosa ci hanno chiesto gli sposi</h2>
+<p>Giulia, 31 anni, architetta paesaggista di Locarno. Marco, 34 anni, ingegnere, cresciuto a Varese. Si sono conosciuti in barca a vela sul lago: per questo il lago è il centro di tutto il progetto. Coppia e brief sono di fantasia.</p>
+<div class="kv"><div><b class="num">CHF 55'000</b><span>Budget massimo dichiarato</span></div><div><b class="num">CHF <span id="b-marg">2'117</span></b><span id="b-marg-l">Margine rispetto al preventivo</span></div><div><b>Giugno 2027</b><span>Un sabato, luce lunga</span></div><div><b>100</b><span>Invitati, 30 dall'Italia</span></div></div>
+<div class="two">
+<div class="box"><h3>Richieste</h3><ul><li>Un solo luogo per tutta la giornata, con vista sul lago.</li><li>Rito simbolico all'aperto: niente chiesa, civile in forma privata.</li><li>Cucina del territorio, con alternative vegetariane vere.</li><li>Festa fino a tardi, con un momento a sorpresa per gli ospiti.</li><li>Attenzione a nonni e bambini: percorsi senza gradini, navetta, menu bimbi.</li></ul>
+<h3>Cosa non vogliono</h3><ul><li>Formalità rigide e tempi morti tra rito e cena.</li><li>Allestimenti usa e getta: i fiori del rito si riusano in sala.</li></ul></div>
+<div class="box"><h3>Priorità di spesa</h3><p class="muted">Da 1 a 5, come indicate dagli sposi al primo incontro. Guidano la ripartizione del budget.</p>
+<div class="pri"><span>Vista e location</span><i><b style="width:100%"></b></i><span>5</span><span>Cucina e vini</span><i><b style="width:100%"></b></i><span>5</span><span>Musica e festa</span><i><b style="width:80%"></b></i><span>4</span><span>Fotografia</span><i><b style="width:80%"></b></i><span>4</span><span>Fiori e allestimenti</span><i><b style="width:60%"></b></i><span>3</span><span>Abiti e accessori</span><i><b style="width:60%"></b></i><span>3</span><span>Stampati e omaggi</span><i><b style="width:40%"></b></i><span>2</span></div></div>
+</div>
+</div></section>
 
 <style>
 #concept{background:var(--paper)}
@@ -168,7 +192,7 @@ summary .cn::after{content:" +";color:var(--gold)} details[open] .cn::after{cont
 <div class="side">
 <div class="ctrl">
 <label for="inv">Invitati: <output id="inv-out" for="inv">100</output> <span class="muted">più 2 sposi, <span id="tav-out">10</span> tavoli da dieci</span></label>
-<input type="range" id="inv" min="60" max="140" step="2" value="100">
+<input type="range" id="inv" min="60" max="140" step="1" value="100">
 <span class="muted">Il preventivo d'esame è calcolato su 100 invitati. <a href="#preventivo" id="reset">Torna alla versione d'esame</a></span>
 </div>
 <div class="btns" id="presets"><button class="btn" type="button" data-p="ess">Essenziale</button><button class="btn on" type="button" data-p="exam">Versione d'esame</button><button class="btn" type="button" data-p="full">Con tutti gli extra</button></div>
@@ -183,6 +207,106 @@ summary .cn::after{content:" +";color:var(--gold)} details[open] .cn::after{cont
 <p class="muted">Prezzi in franchi svizzeri, IVA 8,1% inclusa. Sono stime di mercato per un progetto didattico: vanno confermate con le offerte scritte dei fornitori.</p>
 </div>
 </div>
+</div></section>
+
+<style>
+#fornitori{background:var(--paper)}
+.offs{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.off{border:1px solid var(--line);border-radius:8px;padding:16px;display:flex;flex-direction:column;gap:6px;background:var(--mist);animation:rise .45s both}
+.off.win{border:2px solid var(--peony);background:var(--blush)}
+.off small{font:700 11px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}.off.win small{color:var(--peony)}
+.off b{font:600 28px/1 var(--display)}.off p{font-size:14px}.off p i{font-style:normal;font-weight:700}
+.payt{width:100%;border-collapse:collapse;font-size:14.5px}.payt th{text-align:left;font:700 11.5px/1 var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--soft);padding:8px 6px;border-bottom:2px solid var(--ink)}
+.payt td{padding:8px 6px;border-bottom:1px solid var(--line);white-space:nowrap}.payt td:first-child{white-space:normal}.payt label{display:flex;gap:6px;align-items:center}
+.prog{height:14px;border-radius:99px;background:var(--line);overflow:hidden}.prog i{display:block;height:100%;background:linear-gradient(90deg,var(--sage),var(--lake));transition:width .5s}
+</style>
+<section id="fornitori"><div class="wrap">
+<div class="eyebrow">I fornitori</div>
+<h2>Tre offerte per ogni scelta</h2>
+<p>Per le cinque voci principali ho messo a confronto tre offerte e motivato la scelta. Le offerte sono di fantasia, costruite su prezzi di mercato: nel progetto reale vanno sostituite con i preventivi scritti.</p>
+<div class="btns" id="otabs"></div>
+<div class="offs" id="offs"></div>
+<h3>Acconti e saldi</h3>
+<p class="muted">Importi calcolati sui 100 invitati. Spunta ciò che è stato pagato: la barra mostra quanto è già uscito. Acconto del 30% alla firma, saldo entro la scadenza indicata.</p>
+<div class="prog"><i id="pg-bar" style="width:0"></i></div>
+<p class="num"><b>CHF <span id="pg-paid">0</span></b> pagati su CHF <span id="pg-tot">0</span> (<span id="pg-pc">0</span>%)</p>
+<div style="overflow-x:auto"><table class="payt num" id="payt"></table></div>
+</div></section>
+
+<style>
+.stp{display:flex;align-items:center;gap:12px;margin-top:10px}.stp b{flex:none;width:38px;height:38px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font:600 20px var(--display)}
+#tmap{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:#dfe9e2}
+.tp{cursor:pointer}.tp circle{fill:var(--peony);stroke:#fff;stroke-width:3;transition:r .2s}.tp.on circle{fill:var(--ink)}.tp text{font:700 19px var(--body);fill:#fff;text-anchor:middle;dominant-baseline:central;pointer-events:none}.tp .lb{fill:var(--ink);font-size:20px}
+.tp:focus-visible circle{stroke:var(--gold);stroke-width:5}
+.dir{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
+.sup{border:1px solid var(--line);border-radius:8px;background:var(--paper);padding:14px;display:flex;flex-direction:column;gap:5px;font-size:14.5px;animation:rise .4s both}
+.sup.sel{border:2px solid var(--peony);background:var(--blush)}
+.sup small{font:700 11px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--peony)}
+.sup h4{font-size:22px}.sup a{word-break:break-word}.sup label{display:flex;gap:8px;align-items:center;font-weight:700;margin-top:4px}
+.sup .no{color:var(--soft);font-style:italic}
+.frm{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.frm label{display:flex;flex-direction:column;gap:4px;font-size:13.5px;font-weight:700}
+.frm input,.frm select,.frm textarea,.cmp input,.cmp select{font:inherit;font-weight:400;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink);width:100%}
+.frm textarea{min-height:110px;resize:vertical}.frm .w{grid-column:1/-1}
+fieldset{border:1px solid var(--line);border-radius:8px;padding:14px;margin:0;background:var(--paper);min-width:0}legend{font:600 21px var(--display);padding:0 6px}
+.mail{border:1px solid var(--line);border-radius:8px;background:var(--paper);padding:14px;display:flex;flex-direction:column;gap:8px}
+.mail pre{white-space:pre-wrap;font:400 13.5px/1.5 var(--body);margin:0;background:var(--mist);border-radius:6px;padding:12px;max-height:230px;overflow:auto}
+.mail .hd{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;justify-content:space-between}
+.cmp{width:100%;border-collapse:collapse;font-size:14.5px}.cmp th{text-align:left;font:700 11.5px/1 var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--soft);padding:8px 6px;border-bottom:2px solid var(--ink)}
+.cmp td{padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:middle}.cmp tr.best td{background:#e4efe7}.cmp tr.ex td:first-child::after{content:" · esempio";color:var(--peony);font-size:12px;font-weight:700}
+.up{color:#8c1f2f;font-weight:700}.dn{color:#27573b;font-weight:700}
+</style>
+<section id="richieste"><div class="wrap">
+<div class="eyebrow">Fornitori reali</div>
+<h2>Trova, scrivi, confronta</h2>
+<p>Un elenco di fornitori veri del Locarnese e del Ticino, con i contatti pubblicati sui loro siti o negli elenchi online a dicembre 2026. Controlla ogni contatto prima di scrivere: la pagina non invia nulla, prepara i testi da copiare nella tua posta.</p>
+<div class="stp"><b>1</b><h3>Scegli i fornitori</h3></div>
+<div class="btns" id="dcat"></div>
+<div class="two">
+<div><svg id="tmap" viewBox="0 0 720 470" role="group" aria-label="Mappa schematica del Ticino con le località dei fornitori"></svg><p class="muted">Posizione per località, non per indirizzo. Tocca una località per filtrare l'elenco.</p></div>
+<div style="display:flex;flex-direction:column;gap:10px"><p><b id="d-n">0</b> fornitori in elenco, <b id="d-sel">0</b> selezionati per la richiesta.</p><div class="btns"><button class="btn" type="button" id="d-all">Seleziona quelli visibili</button><button class="btn" type="button" id="d-none">Togli tutte le selezioni</button><button class="btn" type="button" id="d-copy">Copia gli indirizzi email selezionati</button></div><p class="muted" id="d-msg">Seleziona i fornitori a cui vuoi chiedere un preventivo.</p></div>
+</div>
+<div class="dir" id="dir"></div>
+<div class="stp"><b>2</b><h3>Compila la richiesta</h3></div>
+<form id="rq" class="list" autocomplete="off">
+<fieldset><legend>Chi scrive</legend><div class="frm">
+<label for="f-nome">Nome e cognome<input id="f-nome" placeholder="Il tuo nome"></label>
+<label for="f-ruolo">Ruolo<input id="f-ruolo" value="Wedding planner"></label>
+<label for="f-mail">Email per la risposta<input id="f-mail" type="email" placeholder="nome@esempio.ch"></label>
+<label for="f-tel">Telefono<input id="f-tel" type="tel" placeholder="+41 ..."></label>
+</div></fieldset>
+<fieldset><legend>L'evento</legend><div class="frm">
+<label for="f-data">Data<input id="f-data" type="date" value="2027-06-19"></label>
+<label for="f-alt">Date alternative<input id="f-alt" placeholder="Per esempio: 12 o 26 giugno 2027"></label>
+<label for="f-luogo">Luogo<input id="f-luogo" value="Locarnese, Lago Maggiore"></label>
+<label for="f-inv">Invitati adulti<input id="f-inv" type="number" min="1" value="96"></label>
+<label for="f-bim">Bambini<input id="f-bim" type="number" min="0" value="4"></label>
+<label for="f-rito">Tipo di rito<select id="f-rito"><option>Rito simbolico all'aperto</option><option>Rito civile</option><option>Rito religioso</option></select></label>
+<label for="f-ora">Orario del rito<input id="f-ora" type="time" value="16:30"></label>
+<label for="f-fine">Fine della festa<input id="f-fine" type="time" value="02:00"></label>
+<label for="f-stile" class="w">Stile e palette<input id="f-stile" value="Elegante e naturale, vista lago. Verde salvia, rosa peonia, ottone."></label>
+</div></fieldset>
+<fieldset><legend>Cosa chiedi a ogni categoria</legend><p class="muted" style="margin-bottom:10px">Testi già compilati dal progetto: modificali liberamente. Il budget è facoltativo e compare nell'email solo se lo scrivi.</p><div class="frm" id="f-cats"></div></fieldset>
+<fieldset><legend>Condizioni della risposta</legend><div class="frm">
+<label for="f-scad">Risposta entro<input id="f-scad" type="date" value="2026-12-20"></label>
+<label for="f-sop">Sopralluogo o incontro<select id="f-sop"><option>Sì, chiedo un appuntamento</option><option>No, per ora solo il preventivo</option></select></label>
+<label for="f-note" class="w">Note finali<textarea id="f-note" style="min-height:70px" placeholder="Altre richieste valide per tutti i fornitori"></textarea></label>
+</div></fieldset>
+</form>
+<div class="stp"><b>3</b><h3>Lista di invio</h3></div>
+<p class="muted">Un'email pronta per ogni fornitore selezionato. Copia oggetto e testo nella tua posta, poi segna lo stato. Il collegamento "Apri nella posta" può non funzionare dentro questa pagina: in quel caso usa i pulsanti di copia.</p>
+<div class="list" id="mails"></div>
+<div class="stp"><b>4</b><h3>Confronta i preventivi ricevuti</h3></div>
+<p class="muted">Inserisci i prezzi man mano che arrivano. Per ogni categoria vedi il più conveniente, il costo per invitato e lo scarto rispetto alla voce del preventivo d'esame. Le righe segnate "esempio" sono inventate: cancellale quando inserisci le tue.</p>
+<div class="frm cmp" style="align-items:end">
+<label for="c-cat">Categoria<select id="c-cat"></select></label>
+<label for="c-sup">Fornitore<input id="c-sup" list="c-list" placeholder="Nome del fornitore"><datalist id="c-list"></datalist></label>
+<label for="c-pr">Prezzo totale in CHF<input id="c-pr" type="number" min="0" placeholder="0"></label>
+<label for="c-inc">Cosa comprende<input id="c-inc" placeholder="Per esempio: 10 ore, album"></label>
+<button class="btn on" type="button" id="c-add" style="height:44px">Aggiungi al confronto</button>
+</div>
+<p class="muted" id="c-msg"></p>
+<div style="overflow-x:auto"><table class="cmp num" id="cmp"></table></div>
 </div></section>
 
 <style>
@@ -210,6 +334,29 @@ summary .cn::after{content:" +";color:var(--gold)} details[open] .cn::after{cont
 </div></section>
 
 <style>
+.set{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.set div{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:16px}
+.set span{font:700 11.5px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--peony)}
+.set ol{margin:8px 0 0;padding-left:20px;font-size:15px}.set li{margin-bottom:4px}.set li em{font-style:normal;color:var(--soft);font-size:13.5px}
+.eq{display:flex;gap:3px;align-items:flex-end;height:26px}.eq i{width:5px;background:var(--peony);border-radius:2px;animation:eq 1s ease-in-out infinite alternate}.eq i:nth-child(2){animation-delay:.2s}.eq i:nth-child(3){animation-delay:.45s}.eq i:nth-child(4){animation-delay:.1s}.eq i:nth-child(5){animation-delay:.6s}
+@keyframes eq{from{height:20%}to{height:100%}}
+</style>
+<section id="musica"><div class="wrap">
+<div class="eyebrow">La musica</div>
+<h2>La scaletta, momento per momento</h2>
+<div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+<p>Proposta da confermare con gli sposi, il duo e il DJ un mese prima. Volume ridotto in giardino dalle 23:00, festa all'interno della sala a vetri.</p>
+<div class="set">
+<div><span>16:20 · Attesa, duo violino e chitarra</span><ol><li>La vie en rose <em>Édith Piaf</em></li><li>Moon River <em>Henry Mancini</em></li><li>Can't Help Falling in Love <em>Elvis Presley</em></li></ol></div>
+<div><span>16:30 · Rito</span><ol><li>Ingresso della sposa: Canone in re <em>Pachelbel</em></li><li>Rito della sabbia: A Thousand Years <em>Christina Perri</em></li><li>Uscita e lancio del riso: Viva la Vida <em>Coldplay, per archi</em></li></ol></div>
+<div><span>17:15 · Aperitivo</span><ol><li>Swing e bossa nova in sottofondo</li><li>L-O-V-E <em>Nat King Cole</em></li><li>Volare <em>Domenico Modugno</em></li></ol></div>
+<div><span>19:15 · Cena</span><ol><li>Ingresso degli sposi: Signed, Sealed, Delivered <em>Stevie Wonder</em></li><li>Sottofondo jazz e cantautori italiani</li><li>Taglio della torta: Sugar <em>Maroon 5</em></li></ol></div>
+<div><span>22:45 · Primo ballo e festa</span><ol><li>Primo ballo: Perfect <em>Ed Sheeran</em></li><li>Apertura pista: September <em>Earth, Wind &amp; Fire</em></li><li>Anni Ottanta, italiana, dance fino alle 02:00</li></ol></div>
+<div><span>01:50 · Chiusura</span><ol><li>Ultimo brano: Con te partirò <em>Andrea Bocelli</em></li><li>Lista dei brani da non suonare: la forniscono gli sposi</li></ol></div>
+</div>
+</div></section>
+
+<style>
 .maps{display:grid;grid-template-columns:1fr;gap:22px}
 @media (min-width:900px){.maps{grid-template-columns:1fr 1fr}}
 .map{background:var(--paper);border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
@@ -230,6 +377,10 @@ summary .cn::after{content:" +";color:var(--gold)} details[open] .cn::after{cont
 .steps2{padding-top:12px}.steps2+.steps2{padding-top:0}.steps2 .play{background:var(--peony);color:#fff;border-color:var(--peony)}
 .pin.on circle{animation:pulse 1.2s ease-in-out infinite}@keyframes pulse{50%{stroke-width:9;stroke-opacity:.5}}
 .info{animation:none}.info.sw time,.info.sw b,.info.sw span{animation:rise .4s both}
+.vid{display:flex;gap:10px;align-items:center;padding:10px 16px 0}.vid input{flex:1}.vid span{font:700 12px var(--body);color:var(--soft);min-width:38px;text-align:right}
+.map svg{transition:transform .8s}.map.cine svg{transform:perspective(900px) rotateX(16deg) scale(1.04);transform-origin:50% 100%}.map{overflow:hidden}
+.me{fill:#fff;stroke:var(--peony);stroke-width:5}.me-h{fill:var(--peony);opacity:.3;animation:meh 1.2s ease-out infinite;transform-box:fill-box;transform-origin:center}@keyframes meh{from{transform:scale(.6);opacity:.5}to{transform:scale(2.2);opacity:0}}
+.wv{stroke:#fff;stroke-width:2;opacity:.5;animation:wv 3s ease-in-out infinite alternate}.wv:nth-child(2n){animation-delay:1s}@keyframes wv{from{transform:translateX(-10px)}to{transform:translateX(12px)}}
 .steps2 button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
 </style>
 <section id="mappa"><div class="wrap">
@@ -252,6 +403,8 @@ summary .cn::after{content:" +";color:var(--gold)} details[open] .cn::after{cont
 @media (min-width:900px){.seat{grid-template-columns:1.25fr 1fr}}
 #plan{display:block;width:100%;height:auto;background:var(--mist);border:1px solid var(--line);border-radius:6px}
 .tb{cursor:pointer}.tb .top{fill:#fff;stroke:var(--lake);stroke-width:2.5;transition:fill .25s}
+.lt{stroke:#fff;stroke-width:3}.lt.g{fill:#22b866;animation:glowg 1.6s ease-in-out infinite alternate}.lt.r{fill:#e5484d;animation:glowr 1s ease-in-out infinite alternate}@keyframes glowg{from{filter:drop-shadow(0 0 1px #22b866)}to{filter:drop-shadow(0 0 9px #22b866)}}@keyframes glowr{from{filter:drop-shadow(0 0 1px #e5484d)}to{filter:drop-shadow(0 0 10px #e5484d)}}
+.tb .st.wt{fill:#e3b23c}
 .tb .st{fill:var(--sage);transition:opacity .3s}.tb .st.s{fill:#dc8fa9}.tb .st.dim{opacity:.15}.tb .st.hi{stroke:var(--ink);stroke-width:2.5} .tb .no{font:600 34px var(--display);fill:var(--ink);text-anchor:middle;dominant-baseline:central}
 .tb .nm,#plan .nm{font:700 23px var(--body);fill:var(--ink);text-anchor:middle}
 .tb.on .top{fill:var(--ink);stroke:var(--ink)}.tb.on .no{fill:#fff}.gp ol li{animation:rise .35s both}
@@ -268,6 +421,8 @@ summary .cn::after{content:" +";color:var(--gold)} details[open] .cn::after{cont
 .gp li em{grid-column:2/-1;font-style:normal;font-size:13px;color:var(--soft)}
 .gp li mark{background:var(--blush)}
 .bd{font:700 11px/1 var(--body);padding:4px 7px;border-radius:99px;border:1px solid var(--line);white-space:nowrap}
+.bd.rs{cursor:pointer;background:#dfeae3;border-color:var(--sage)}.bd.rs.r1{background:#f6ead0;border-color:#d9b85e}.bd.rs.r2{background:#f6d9d9;border-color:#d98a8a;text-decoration:line-through}
+.gp li.hand{background:var(--blush);box-shadow:inset 4px 0 var(--peony)}.gp.mv li{cursor:pointer}.tb .st.ab{fill:none;stroke:var(--soft);stroke-width:1.5;stroke-dasharray:3 2}
 .bd.s{background:var(--blush);border-color:#e6b9c7}.bd.m{background:#dfeae3;border-color:var(--sage)}
 #q{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:6px;font:inherit;background:#fff;color:var(--ink)}
 #res{display:flex;flex-direction:column;gap:6px}
@@ -279,9 +434,12 @@ summary .cn::after{content:" +";color:var(--gold)} details[open] .cn::after{cont
 <div class="eyebrow">I tavoli</div>
 <h2>Dieci luoghi del lago, cento posti assegnati</h2>
 <p>Ogni tavolo porta il nome di un luogo del Locarnese; gli sposi siedono al tavolo Isole di Brissago. Tocca un tavolo per vedere chi ci siede, oppure cerca un invitato. I nomi sono di fantasia.</p>
-<div class="kp"><span><b id="k-s">0</b> ospiti lato sposa</span><span><b id="k-m">0</b> ospiti lato sposo</span><span><b id="k-x">0</b> esigenze segnalate al catering</span></div>
+<div class="kp"><span><b id="r-c">0</b> confermati</span><span><b id="r-w">0</b> in attesa</span><span><b id="r-a">0</b> assenti</span><span><b id="k-s">0</b> ospiti lato sposa</span><span><b id="k-m">0</b> ospiti lato sposo</span><span><b id="k-x">0</b> esigenze segnalate al catering</span></div>
+<div class="btns"><button class="btn" type="button" id="mv" aria-pressed="false">Sposta gli invitati</button><button class="btn" type="button" id="r-use">Ricalcola il preventivo sui confermati</button></div>
+<p class="muted" id="mv-out">Tocca lo stato di un ospite per cambiarlo: confermato, in attesa, assente.</p>
 <div class="btns" id="filt"></div>
 <p class="muted" id="filt-out">Posti rosa: lato sposa. Posti verdi: lato sposo.</p>
+<p class="muted">Luce sul tavolo: <b style="color:#178a4c">verde</b> se tutti e dieci hanno confermato, <b style="color:#c0323a">rossa</b> se mancano risposte o ci sono assenze. Posto giallo: in attesa. Posto tratteggiato: assente. Le luci seguono le risposte date nella pagina degli inviti.</p>
 <div class="seat">
 <svg id="plan" viewBox="0 0 720 680" role="group" aria-label="Schema dei tavoli nella sala a vetri"></svg>
 <div style="display:flex;flex-direction:column;gap:12px">
@@ -289,6 +447,66 @@ summary .cn::after{content:" +";color:var(--gold)} details[open] .cn::after{cont
 <input id="q" type="search" placeholder="Per esempio: Bernasconi" autocomplete="off">
 <div id="res"></div>
 <div class="gp" id="gp" aria-live="polite"></div>
+</div>
+</div>
+</div></section>
+
+<style>
+#inviti{background:var(--mist)}
+.inv{display:grid;grid-template-columns:1fr;gap:26px;align-items:start}@media (min-width:900px){.inv{grid-template-columns:minmax(300px,420px) 1fr}.inv .stage{position:sticky;top:70px}}
+.stage{display:flex;flex-direction:column;gap:12px;align-items:center}
+.cardw{width:100%;max-width:400px;perspective:1200px}
+.icard{position:relative;aspect-ratio:5/7;border-radius:6px;overflow:hidden;box-shadow:0 18px 40px rgba(15,34,48,.28);display:flex;flex-direction:column;justify-content:center;gap:2.2%;padding:11% 9%;text-align:center;transform-style:preserve-3d}
+.icard.left{text-align:left;align-items:flex-start}.icard.flip{animation:flip 1.1s cubic-bezier(.2,.7,.2,1)}@keyframes flip{from{transform:rotateY(-95deg) scale(.9)}to{transform:none}}
+.icard>*{position:relative;z-index:2}.icard canvas,.icard>img,.icard .orn{position:absolute;inset:0;width:100%;height:100%;z-index:1}.icard>img{object-fit:cover;z-index:0}.icard canvas{pointer-events:none;z-index:3}
+.icard .ey{font-size:clamp(9px,2.6vw,11.5px);letter-spacing:.2em;text-transform:uppercase}
+.icard .nm{line-height:1.05;margin:2% 0}.icard .tx{font-size:clamp(11px,3.2vw,14px);line-height:1.5}.icard .dt{font-size:clamp(13px,3.8vw,17px);letter-spacing:.08em;font-weight:600}
+.icard .rs{font-size:clamp(9px,2.6vw,11.5px);letter-spacing:.12em;margin-top:2%}
+.icard .ln{width:44px;height:1px;margin:1% auto}.icard.left .ln{margin-left:0}
+.tpl{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px}
+.tpl button{border:2px solid transparent;border-radius:6px;padding:0;overflow:hidden;text-align:center;background:none;display:flex;flex-direction:column}
+.tpl button i{display:grid;place-items:center;aspect-ratio:5/6;font-style:normal;font-size:22px}
+.tpl button span{font-size:11.5px;font-weight:700;padding:5px 2px;background:var(--paper);line-height:1.2}
+.tpl button.on{border-color:var(--peony);box-shadow:0 0 0 2px var(--blush)}
+.rv{background:var(--paper);border:2px solid var(--peony);border-radius:8px;padding:16px}
+.seg{display:flex;gap:8px;flex-wrap:wrap}.seg label{flex-direction:row!important;align-items:center;gap:6px!important;border:1px solid var(--line);border-radius:99px;padding:8px 14px;background:#fff;font-weight:700}
+.seg input{width:auto!important}
+</style>
+<section id="inviti"><div class="wrap">
+<div class="eyebrow">Gli inviti</div>
+<h2>Ventiquattro stili, un invito che risponde</h2>
+<p>Scegli uno stile, modifica i testi oppure carica il tuo disegno. Ogni stile ha la sua animazione. In fondo l'invitato risponde: la risposta aggiorna lo schema dei tavoli e compare nella dashboard.</p>
+<div class="inv">
+<div class="stage">
+<div class="cardw"><div class="icard" id="icard"></div></div>
+<div class="btns" style="justify-content:center"><button class="btn" type="button" id="i-play">Rivedi l'apertura</button><button class="btn" type="button" id="i-anim" aria-pressed="true">Animazione</button><button class="btn" type="button" id="i-orn" aria-pressed="true">Decoro</button><button class="btn" type="button" id="i-al">Allinea a sinistra</button></div>
+<p class="muted" id="i-name" style="text-align:center"></p>
+</div>
+<div class="list">
+<h3>Stile</h3>
+<div class="tpl" id="tpl"></div>
+<fieldset><legend>Testi dell'invito</legend><div class="frm">
+<label for="i-a">Sposa<input id="i-a" value="Giulia"></label>
+<label for="i-b">Sposo<input id="i-b" value="Marco"></label>
+<label for="i-top" class="w">Apertura<input id="i-top" value="Insieme alle loro famiglie"></label>
+<label for="i-msg" class="w">Frase<input id="i-msg" value="sono felici di invitarvi al loro matrimonio"></label>
+<label for="i-d">Data<input id="i-d" value="Sabato 19 giugno 2027"></label>
+<label for="i-h">Orario<input id="i-h" value="ore 16:30"></label>
+<label for="i-p" class="w">Luogo<input id="i-p" value="Tenuta sul Lago Maggiore, Locarnese"></label>
+<label for="i-r" class="w">Risposta<input id="i-r" value="Gradita conferma entro il 30 aprile 2027"></label>
+<label for="i-sz">Grandezza dei nomi<input id="i-sz" type="range" min="70" max="140" value="100"></label>
+<label for="i-up">Il tuo disegno come sfondo<input id="i-up" type="file" accept="image/*"></label>
+</div><div class="btns" style="margin-top:10px"><button class="btn" type="button" id="i-txt" aria-pressed="true">Testo sopra il mio disegno</button><button class="btn" type="button" id="i-rm">Togli il mio disegno</button></div></fieldset>
+<div class="rv"><h3>Rispondi all'invito</h3><p class="muted" style="margin-bottom:10px">Così la vede l'invitato. Scrivi un nome presente nella lista dei tavoli.</p>
+<form id="rv" class="frm" autocomplete="off">
+<label for="r-n" class="w">Nome e cognome<input id="r-n" list="r-l" placeholder="Come sull'invito" required><datalist id="r-l"></datalist></label>
+<div class="w"><span style="font-size:13.5px;font-weight:700">Ci sarai?</span><div class="seg" style="margin-top:4px"><label for="r-y"><input type="radio" name="rp" id="r-y" value="0" checked> Sì, ci sarò</label><label for="r-m"><input type="radio" name="rp" id="r-m" value="1"> Non lo so ancora</label><label for="r-no"><input type="radio" name="rp" id="r-no" value="2"> Non potrò esserci</label></div></div>
+<label for="r-menu">Menu<select id="r-menu"><option>Classico</option><option>Vegetariano</option><option>Vegano</option><option>Bimbi</option></select></label>
+<label for="r-bus">Navetta<select id="r-bus"><option>Non mi serve</option><option>Salgo a Locarno</option><option>Salgo a Minusio</option></select></label>
+<label for="r-al" class="w">Allergie o esigenze<input id="r-al" placeholder="Per esempio: senza glutine"></label>
+<label for="r-ms" class="w">Un messaggio per gli sposi<input id="r-ms" placeholder="Facoltativo"></label>
+<button class="btn on" type="submit" style="height:46px">Invia la risposta</button>
+</form><p id="rv-out" style="margin-top:10px;font-weight:700" aria-live="polite"></p><p class="muted sync">Risposte salvate su questo dispositivo.</p></div>
 </div>
 </div>
 </div></section>
@@ -334,13 +552,39 @@ summary .cn::after{content:" +";color:var(--gold)} details[open] .cn::after{cont
 </div></section>
 
 <style>
-#pagamenti{background:var(--paper)}
+#rischi{background:var(--paper)}
+.risk{width:100%;border-collapse:collapse;font-size:14.5px}.risk th{text-align:left;font:700 11.5px/1 var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--soft);padding:8px 6px;border-bottom:2px solid var(--ink)}
+.risk td{padding:9px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+.lv{font:700 11px/1 var(--body);padding:4px 8px;border-radius:99px;white-space:nowrap}.lv.a{background:#f6d9d9;color:#8c1f2f}.lv.m{background:#f6ead0;color:#7a5a12}.lv.b{background:#dfeae3;color:#27573b}
+</style>
+<section id="rischi"><div class="wrap">
+<div class="eyebrow">Rischi, permessi, contratti</div>
+<h2>Cosa può andare storto, e cosa facciamo</h2>
+<div style="overflow-x:auto"><table class="risk">
+<tr><th>Rischio</th><th>Probabilità</th><th>Impatto</th><th>Contromisura</th></tr>
+<tr><td>Pioggia o temporale</td><td><span class="lv m">Media</span></td><td><span class="lv a">Alto</span></td><td>Sala a vetri e portico già compresi. Decisione alle 10:00. Venti ombrelli bianchi di scorta.</td></tr>
+<tr><td>Caldo intenso durante il rito</td><td><span class="lv m">Media</span></td><td><span class="lv m">Medio</span></td><td>Ventagli, acqua aromatizzata, rito di 35 minuti, posti all'ombra per gli anziani.</td></tr>
+<tr><td>Fornitore assente il giorno stesso</td><td><span class="lv b">Bassa</span></td><td><span class="lv a">Alto</span></td><td>Clausola di sostituzione nel contratto e un nominativo di riserva per foto, musica e celebrante.</td></tr>
+<tr><td>Ritardo della navetta</td><td><span class="lv b">Bassa</span></td><td><span class="lv m">Medio</span></td><td>Partenza 75 minuti prima del rito. Numero dell'autista alla regia.</td></tr>
+<tr><td>Variazione degli invitati</td><td><span class="lv a">Alta</span></td><td><span class="lv m">Medio</span></td><td>Numero definitivo dieci giorni prima. Prezzo per coperto bloccato da 90 a 110 persone.</td></tr>
+<tr><td>Allergie non segnalate</td><td><span class="lv b">Bassa</span></td><td><span class="lv a">Alto</span></td><td>Domanda nella conferma di partecipazione, elenco al catering, tre menu neutri di scorta.</td></tr>
+<tr><td>Guasto all'impianto audio</td><td><span class="lv b">Bassa</span></td><td><span class="lv m">Medio</span></td><td>Secondo microfono e cassa a batteria per il rito.</td></tr>
+<tr><td>Sforamento del budget</td><td><span class="lv m">Media</span></td><td><span class="lv m">Medio</span></td><td>Fondo imprevisti del 5%. Ogni extra passa da una conferma scritta degli sposi.</td></tr>
+</table></div>
+<div class="two">
+<div class="box"><h3>Permessi da verificare</h3><ul><li>Musica all'aperto e orari di quiete: regolamento del Comune e condizioni della tenuta.</li><li>Spettacolo pirotecnico: autorizzazione comunale e ditta abilitata.</li><li>Drone: regole dell'Ufficio federale dell'aviazione civile e consenso della tenuta.</li><li>Lanterne volanti: in molti Comuni sono vietate, in alternativa lanterne galleggianti o a terra.</li><li>Matrimonio civile: pratica all'Ufficio dello stato civile, da avviare con anticipo.</li></ul><p class="muted">Sono punti da controllare con gli enti competenti prima della firma dei contratti.</p></div>
+<div class="box"><h3>Clausole nei contratti</h3><ul><li>Acconto del 30% e saldo a scadenza scritta.</li><li>Annullamento: penali a scaglioni, con date precise.</li><li>Forza maggiore e maltempo: cosa viene rimborsato.</li><li>Sostituzione del fornitore in caso di impedimento.</li><li>Orari, numero di persone e materiale forniti.</li><li>Diritti sulle fotografie e tempi di consegna.</li><li>Assicurazione di responsabilità civile dell'evento.</li></ul></div>
+</div>
+</div></section>
+
+<style>
+#pagamenti{background:var(--mist)}
 .pay{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
-.pay div{background:var(--mist);border:1px solid var(--line);border-left:4px solid var(--peony);border-radius:4px;padding:14px 16px}
+.pay div{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--peony);border-radius:4px;padding:14px 16px}
 .pay b{display:block;font:600 28px/1.1 var(--display)}
 .pay span{font-size:13.5px;color:var(--soft)}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 22px;padding:0;margin:0;list-style:none}
-.steps li{border-top:1px solid var(--line);padding-top:8px;font-size:15px}
+.steps>div{border-top:2px solid var(--gold);padding-top:8px;font-size:15px;display:flex;flex-direction:column;gap:6px}.steps label{display:flex;gap:8px;align-items:flex-start}.steps input:checked+span{text-decoration:line-through;color:var(--soft)}
 .steps b{color:var(--lake)}
 </style>
 <section id="pagamenti"><div class="wrap">
@@ -351,16 +595,48 @@ summary .cn::after{content:" +";color:var(--gold)} details[open] .cn::after{cont
 <div><span>20 aprile 2027 · 60 giorni prima · 40%</span><b>CHF <span id="p2">21'153</span></b></div>
 <div><span>9 giugno 2027 · saldo · 30%</span><b>CHF <span id="p3">15'865</span></b></div>
 </div>
-<ul class="steps">
-<li><b>12 mesi prima.</b> Budget, lista invitati, scelta di data e location.</li>
-<li><b>10 mesi prima.</b> Conferma di catering, fotografo, video e DJ.</li>
-<li><b>8 mesi prima.</b> Abito della sposa, celebrante, progetto floreale.</li>
-<li><b>6 mesi prima.</b> Partecipazioni, navetta, alloggi per chi viene da fuori.</li>
-<li><b>4 mesi prima.</b> Spedizione degli inviti, fedi, abito dello sposo.</li>
-<li><b>2 mesi prima.</b> Prova menu, prova trucco, pratica di stato civile.</li>
-<li><b>1 mese prima.</b> Conferme, disposizione dei tavoli, scaletta musicale.</li>
-<li><b>Ultima settimana.</b> Numeri definitivi al catering, saldo, piano B in caso di pioggia.</li>
-</ul>
+<h3>Checklist dei dodici mesi</h3>
+<div class="prog"><i id="ck-bar" style="width:0"></i></div>
+<p class="muted"><b id="ck-n" style="color:var(--ink)">0</b> attività completate su <span id="ck-t">0</span>. Le spunte restano salvate su questo dispositivo, se il browser lo consente.</p>
+<div class="steps" id="chk"></div>
+</div></section>
+
+<style>
+#dashboard{background:var(--night);color:#e9f0ed}#dashboard h2,#dashboard h3{color:#fff}#dashboard .eyebrow{color:var(--champ)}
+.lock{max-width:420px;border:1px solid rgba(227,200,143,.4);border-radius:10px;padding:22px;display:flex;flex-direction:column;gap:12px;background:rgba(255,255,255,.05)}
+.lock svg{width:54px;height:54px;stroke:var(--champ);fill:none;stroke-width:2}.lock.ok .sh{animation:unl .7s both;transform-origin:30px 22px}@keyframes unl{to{transform:rotate(-38deg) translateY(-3px)}}
+.lock.no{animation:shake .4s}@keyframes shake{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+.lock input{font:600 28px var(--display);letter-spacing:.4em;text-align:center;padding:10px;border-radius:8px;border:1px solid var(--champ);background:#0b1a27;color:#fff;width:100%}
+#dash-in{display:flex;flex-direction:column;gap:22px;animation:rise .7s both}
+.dk{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.dk div{border:1px solid rgba(227,200,143,.3);border-radius:8px;padding:12px 14px;background:rgba(255,255,255,.05)}.dk b{display:block;font:600 30px/1.1 var(--display);color:#fff}.dk span{font-size:12.5px;color:#b9cbc7}
+.dbox{background:rgba(255,255,255,.06);border:1px solid #2f4a55;border-radius:8px;padding:16px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.sem{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}.sem div{display:flex;gap:10px;align-items:center;border:1px solid #2f4a55;border-radius:8px;padding:8px 10px;font-size:14px}
+.sem i{flex:none;width:16px;height:16px;border-radius:50%}.sem i.g{background:#22b866;box-shadow:0 0 10px #22b866}.sem i.r{background:#e5484d;box-shadow:0 0 10px #e5484d;animation:bl 1s infinite alternate}@keyframes bl{to{opacity:.45}}
+.road{display:flex;overflow-x:auto;gap:0;padding:8px 0 4px}.road div{flex:1 0 108px;position:relative;padding-top:30px;font-size:12.5px;text-align:center;color:#cddad6}
+.road div::before{content:"";position:absolute;top:10px;left:0;right:0;height:4px;background:#2f4a55}.road div.d::before{background:var(--champ)}.road div.p::before{background:linear-gradient(90deg,var(--champ) var(--pc),#2f4a55 var(--pc))}
+.road div::after{content:"";position:absolute;top:3px;left:50%;margin-left:-9px;width:18px;height:18px;border-radius:50%;background:#14323d;border:3px solid #4a6770}.road div.d::after{background:var(--champ);border-color:var(--champ)}.road div.p::after{border-color:var(--champ);animation:bl 1s infinite alternate}
+.road b{display:block;color:#fff}
+.dt{width:100%;border-collapse:collapse;font-size:14px}.dt th{text-align:left;font:700 11px/1 var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--champ);padding:8px 6px;border-bottom:1px solid var(--champ)}.dt td{padding:8px 6px;border-bottom:1px solid #2f4a55;vertical-align:top}
+#dashboard .prog{background:#2f4a55}#dashboard .btn{background:transparent;color:#fff;border-color:#4a6770}#dashboard .muted{color:#b9cbc7}
+</style>
+<section id="dashboard"><div class="wrap">
+<div class="eyebrow">Dashboard riservata</div>
+<h2>La cabina di regia</h2>
+<div class="lock" id="lock"><svg viewBox="0 0 60 60" aria-hidden="true"><path class="sh" d="M18 28v-9a12 12 0 0124 0v9"/><rect x="12" y="28" width="36" height="26" rx="4"/><circle cx="30" cy="41" r="3"/></svg>
+<p>Area per la wedding planner e gli sposi. Inserisci il codice di quattro cifre per aprire.</p>
+<label for="code" class="muted">Codice di accesso</label><input id="code" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="••••">
+<button class="btn" type="button" id="unlock" style="background:var(--champ);color:var(--ink);border-color:var(--champ)">Apri la dashboard</button><p id="lock-out" class="muted" aria-live="polite"></p></div>
+<div id="dash-in" hidden>
+<div class="dk" id="dk"></div>
+<div class="dbox"><h3>Semaforo dei tavoli</h3><p class="muted">Verde: dieci conferme su dieci. Rosso: risposte mancanti o assenze.</p><div class="sem" id="sem"></div></div>
+<div class="dbox"><h3>Tappe e progressi</h3><div class="road" id="road"></div></div>
+<div class="two">
+<div class="dbox"><h3>Pagamenti ai fornitori</h3><div class="prog"><i id="dp-bar" style="width:0"></i></div><p id="dp-t"></p><h3>Richieste di preventivo</h3><p id="dq-t"></p></div>
+<div class="dbox"><h3>Esigenze raccolte</h3><p id="dn-t"></p><h3>Da fare adesso</h3><ul id="dtodo" style="margin:0;padding-left:18px;font-size:14.5px"></ul></div>
+</div>
+<div class="dbox"><h3>Risposte arrivate dagli inviti</h3><p class="muted sync">Risposte salvate su questo dispositivo.</p><div id="sb-box" hidden><p class="muted">Risposte degli invitati reali: inserisci il codice del database per caricarle.</p><div class="btns"><input id="sb-code" type="password" autocomplete="off" aria-label="Codice del database" placeholder="Codice del database" style="font:inherit;padding:9px 12px;border-radius:99px;border:1px solid #4a6770;background:#0b1a27;color:#fff"><button class="btn" type="button" id="sb-load">Carica le risposte dal database</button></div><p class="muted" id="sb-out" aria-live="polite"></p></div><div class="btns"><button class="btn" type="button" id="d-sim">Simula dieci risposte</button><button class="btn" type="button" id="d-rst">Azzera le risposte</button><button class="btn" type="button" id="d-lock">Chiudi la dashboard</button></div><div style="overflow-x:auto"><table class="dt" id="dt"></table></div></div>
+</div>
 </div></section>
 
 <style>
@@ -410,6 +686,7 @@ function render(){
   set('inv-out',inv);set('tav-out',Math.ceil(inv/10));set('h-cov',inv+D.sposi);
   num('s-sub',sub);num('s-imp',imp);num('s-tot',tot);num('h-tot',tot);num('h-pp',tot/inv);
   const a=Math.round(tot*.3),b=Math.round(tot*.4);num('p1',a);num('p2',b);num('p3',tot-a-b);
+  const mg=55000-tot;$('b-marg').textContent=f(Math.abs(mg));$('b-marg-l').textContent=mg>=0?'Margine rispetto al preventivo':'Sopra il budget massimo';
   const optOn=D.cats.flatMap(c=>c.items).filter(it=>it.o&&!off.has(it.n)).map(it=>it.n),base=D.cats.slice(0,-1).flatMap(c=>c.items).filter(it=>it.o).map(it=>it.n);
   const pr=optOn.length===0?'ess':optOn.length===base.length&&base.every(n=>optOn.includes(n))?'exam':optOn.length===base.length+EXT.length?'full':'';
   document.querySelectorAll('#presets .btn').forEach(b=>b.classList.toggle('on',b.dataset.p===pr));
@@ -475,29 +752,39 @@ mapUI('map2','st2','in2',
   [464,112,'22:45','Pista e DJ','Primo ballo, poi festa fino alle 02:00. Open bar sul lato della sala verso la terrazza.','Festa']]);
 
 /* ---------- tavoli ---------- */
+const ST=['Confermato','In attesa','Assente'];let hand=null,moveOn=false,SV={};try{SV=JSON.parse(localStorage.getItem('wed-st')||'null')||{}}catch(e){}D.tables.forEach((t,i)=>t.seats.forEach((s,k)=>{const g=i*10+k;s.st=SV[s.n]!==undefined?SV[s.n]:[17,58,93].includes(g)?2:g%11===5?1:0}));
 const POS=[[270,170],[450,170],[90,170],[630,170],[90,360],[630,360],[90,550],[270,550],[450,550],[630,550]];
 let cur=0;
 function plan(){
   let h=`<rect x="200" y="22" width="320" height="52" rx="8" fill="#fff" stroke="#a98545" stroke-width="2.5"/><text x="360" y="50" class="nm" dominant-baseline="central">Isole di Brissago · Sposi</text><circle cx="335" cy="88" r="8" fill="#b9486b"/><circle cx="385" cy="88" r="8" fill="#b9486b"/>
   <rect x="200" y="290" width="320" height="150" rx="8" fill="#f4e3e8" stroke="#d39aae" stroke-dasharray="6 6"/><text x="360" y="356" class="nm" dominant-baseline="central">Pista da ballo</text><text x="360" y="386" class="zs" text-anchor="middle">DJ lato terrazza</text>
   <text x="360" y="668" class="zs" text-anchor="middle">Ingresso della sala e tableau</text>`;
-  D.tables.forEach((t,i)=>{const [x,y]=POS[i];let s='';for(let k=0;k<10;k++){const a=k/10*2*Math.PI-Math.PI/2;s+=`<circle class="st ${t.seats[k].s==='Sposa'?'s':''}" data-s="${i}-${k}" style="animation-delay:${(i*40+k*25)}ms" cx="${x+Math.cos(a)*58}" cy="${y+Math.sin(a)*58}" r="8.5"><title>${t.seats[k].n}</title></circle>`}
-    h+=`<g class="tb" data-t="${i}" tabindex="0" role="button" aria-label="Tavolo ${i+1}, ${t.name}: ${t.grp}">${s}<circle class="top" cx="${x}" cy="${y}" r="44"/><text class="no" x="${x}" y="${y}">${i+1}</text><text class="nm" x="${x}" y="${y+92}">${t.name}</text></g>`});
+  D.tables.forEach((t,i)=>{const [x,y]=POS[i];let s='';for(let k=0;k<10;k++){const a=k/10*2*Math.PI-Math.PI/2;s+=`<circle class="st ${t.seats[k].st===2?'ab':t.seats[k].st===1?'wt':t.seats[k].s==='Sposa'?'s':''}" data-s="${i}-${k}" style="animation-delay:${(i*40+k*25)}ms" cx="${x+Math.cos(a)*58}" cy="${y+Math.sin(a)*58}" r="8.5"><title>${t.seats[k].n}</title></circle>`}
+    h+=`<g class="tb" data-t="${i}" tabindex="0" role="button" aria-label="Tavolo ${i+1}, ${t.name}: ${t.grp}">${s}<circle class="top" cx="${x}" cy="${y}" r="44"/><circle class="lt ${t.seats.every(s=>s.st===0)?'g':'r'}" cx="${x+40}" cy="${y-40}" r="11"><title>${t.seats.every(s=>s.st===0)?'Tavolo completo: tutti confermati':'Risposte mancanti o assenze'}</title></circle><text class="no" x="${x}" y="${y}">${i+1}</text><text class="nm" x="${x}" y="${y+92}">${t.name}</text></g>`});
   $('plan').innerHTML=h;
 }
-function show(i,hl){cur=i;const t=D.tables[i];document.querySelectorAll('.tb').forEach((g,j)=>g.classList.toggle('on',j==i));
-  $('gp').innerHTML=`<header><small>Tavolo ${i+1} · ${t.grp}</small><h3>${t.name}</h3></header><ol>${t.seats.map(s=>`<li><span>${s.n===hl?`<mark>${s.n}</mark>`:s.n}</span><span class="bd ${s.s==='Sposa'?'s':'m'}">${s.s}</span>${s.r||s.x?`<em>${[s.r,s.x].filter(Boolean).join(' · ')}</em>`:''}</li>`).join('')}</ol>`}
+function show(i,hl){cur=i;const t=D.tables[i];document.querySelectorAll('.tb').forEach((g,j)=>g.classList.toggle('on',j==i));$('gp').classList.toggle('mv',moveOn);
+  $('gp').innerHTML=`<header><small>Tavolo ${i+1} · ${t.grp}</small><h3>${t.name}</h3></header><ol>${t.seats.map((s,k)=>`<li data-k="${k}" class="${hand&&hand.t===i&&hand.k===k?'hand':''}"><span>${s.n===hl?`<mark>${s.n}</mark>`:s.n}</span><span><button type="button" class="bd rs r${s.st}" data-rs="${k}" aria-label="Stato di ${s.n}: ${ST[s.st]}. Tocca per cambiare">${ST[s.st]}</button> <span class="bd ${s.s==='Sposa'?'s':'m'}">${s.s}</span></span>${s.r||s.x?`<em>${[s.r,s.x].filter(Boolean).join(' · ')}</em>`:''}</li>`).join('')}</ol>`}
+function rsvp(){const a=all();[0,1,2].forEach((v,j)=>$(['r-c','r-w','r-a'][j]).textContent=a.filter(s=>s.st===v).length)}
 plan();show(0);
-const all=D.tables.flatMap((t,i)=>t.seats.map(s=>({...s,t:i})));
+function all(){return D.tables.flatMap((t,i)=>t.seats.map(s=>({...s,t:i})))}rsvp();
 const FL=[['all','Tutti',s=>true],['sa','Lato sposa',s=>s.s==='Sposa'],['so','Lato sposo',s=>s.s==='Sposo'],['te','Testimoni',s=>/Testimone/.test(s.r)],['sp','Menu speciali',s=>s.x&&!/Bambin|Sedia/.test(s.x)],['ki','Bambini',s=>/Bambin/.test(s.x)],['ac','Accessibilità',s=>/Sedia/.test(s.x)]];
-$('filt').innerHTML=FL.map((x,i)=>`<button class="btn${i?'':' on'}" type="button" data-f="${x[0]}">${x[1]} · ${all.filter(x[2]).length}</button>`).join('');
+$('filt').innerHTML=FL.map((x,i)=>`<button class="btn${i?'':' on'}" type="button" data-f="${x[0]}">${x[1]} · ${all().filter(x[2]).length}</button>`).join('');
 $('filt').addEventListener('click',e=>{const k=e.target.dataset.f;if(!k)return;const fl=FL.find(x=>x[0]===k);[...$('filt').children].forEach(b=>b.classList.toggle('on',b===e.target));
-  const m=all.filter(fl[2]);document.querySelectorAll('.st').forEach(c=>{const [i,j]=c.dataset.s.split('-');const ok=fl[2](D.tables[i].seats[j]);c.classList.toggle('dim',k!=='all'&&!ok);c.classList.toggle('hi',k!=='all'&&ok)});
+  const m=all().filter(fl[2]);document.querySelectorAll('.st').forEach(c=>{const [i,j]=c.dataset.s.split('-');const ok=fl[2](D.tables[i].seats[j]);c.classList.toggle('dim',k!=='all'&&!ok);c.classList.toggle('hi',k!=='all'&&ok)});
   $('filt-out').textContent=k==='all'?'Posti rosa: lato sposa. Posti verdi: lato sposo.':m.length>12?`${m.length} ospiti evidenziati sullo schema.`:m.map(s=>`${s.n} (${D.tables[s.t].name})`).join(', ')+'.'});
-$('k-s').textContent=all.filter(s=>s.s==='Sposa').length;$('k-m').textContent=all.filter(s=>s.s==='Sposo').length;$('k-x').textContent=all.filter(s=>s.x).length;
+$('k-s').textContent=all().filter(s=>s.s==='Sposa').length;$('k-m').textContent=all().filter(s=>s.s==='Sposo').length;$('k-x').textContent=all().filter(s=>s.x).length;
+$('gp').addEventListener('click',e=>{const rs=e.target.dataset.rs;if(rs!==undefined){const st=D.tables[cur].seats[rs];st.st=(st.st+1)%3;rsvp();plan();show(cur);return}
+  const li=e.target.closest('li');if(!moveOn||!li)return;const k=+li.dataset.k;
+  if(!hand){hand={t:cur,k};$('mv-out').textContent=`${D.tables[cur].seats[k].n} selezionato. Tocca un altro tavolo sullo schema, poi l'ospite con cui scambiare il posto.`}
+  else if(hand.t===cur&&hand.k===k){hand=null;$('mv-out').textContent='Selezione annullata. Tocca un ospite per ricominciare.'}
+  else{const A=D.tables[hand.t].seats,B=D.tables[cur].seats,x=A[hand.k],y=B[k];A[hand.k]=y;B[k]=x;$('mv-out').textContent=`Scambiati: ${x.n} ora è al tavolo ${D.tables[cur].name}, ${y.n} al tavolo ${D.tables[hand.t].name}.`;hand=null;plan()}
+  show(cur)});
+$('mv').addEventListener('click',e=>{moveOn=!moveOn;hand=null;e.currentTarget.setAttribute('aria-pressed',String(moveOn));$('mv-out').textContent=moveOn?'Tocca un ospite nella lista per selezionarlo, poi un altro tavolo e l\'ospite con cui scambiarlo.':'Tocca lo stato di un ospite per cambiarlo: confermato, in attesa, assente.';show(cur)});
+$('r-use').addEventListener('click',()=>{const n=all().filter(s=>s.st===0).length;$('inv').value=Math.max(60,n);render();$('mv-out').textContent=`Preventivo ricalcolato su ${Math.max(60,n)} invitati confermati. Per tornare a 100 usa "Torna alla versione d'esame" nel preventivo.`;$('preventivo').scrollIntoView({behavior:RM?'auto':'smooth'})});
 const pk=e=>{const g=e.target.closest('.tb');if(g&&(e.type==='click'||e.key==='Enter'||e.key===' ')){e.preventDefault();show(+g.dataset.t)}};
 $('plan').addEventListener('click',pk);$('plan').addEventListener('keydown',pk);
-$('q').addEventListener('input',e=>{const v=e.target.value.trim().toLowerCase();const m=v.length>1?all.filter(s=>s.n.toLowerCase().includes(v)):[];
+$('q').addEventListener('input',e=>{const v=e.target.value.trim().toLowerCase();const m=v.length>1?all().filter(s=>s.n.toLowerCase().includes(v)):[];
   document.querySelectorAll('.tb').forEach((g,j)=>g.classList.toggle('hit',m.some(s=>s.t==j)));
   $('res').innerHTML=v.length>1?(m.length?m.slice(0,6).map(s=>`<button type="button" data-t="${s.t}" data-n="${s.n}"><b>${s.n}</b> · tavolo ${s.t+1}, ${D.tables[s.t].name}</button>`).join(''):'<span class="muted">Nessun invitato con questo nome. Controlla come è scritto.</span>'):''});
 $('res').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.t,b.dataset.n)});
@@ -526,7 +813,7 @@ function clock(){const v=+$('clock').value;let ci=0;TL.forEach((t,i)=>{if(t[0]<=
   [...$('tl').children].forEach((d,i)=>{d.classList.toggle('cur',i===ci);d.classList.toggle('past',i<ci)});
   [...$('team').rows].forEach((r,i)=>{if(i)r.classList.toggle('act',TEAM[i-1][1]<=v&&v<TEAM[i-1][2])});
   $('sky-m').style.left=((v-600)/960*100)+'%'}
-$('clock').addEventListener('input',clock);clock();
+$('clock').addEventListener('input',()=>{clock();if(window.sceneNight)window.sceneNight(+$('clock').value>=1275?1:0)});clock();
 $('h-days').textContent=Math.max(0,Math.ceil((new Date(2027,5,19)-new Date())/864e5));
 
 /* ---------- coriandoli ---------- */
@@ -541,7 +828,7 @@ $('viva').addEventListener('click',()=>{burst(.5,.6);setTimeout(()=>burst(.2,.5)
 
 /* ---------- scena di copertina ---------- */
 (function(){
-const c=$('scene'),x=c.getContext('2d');let W=0,H=0,on=true,night=0,nightT=0,last=0,T=0,nextFw=2.6,queue=[];
+const c=$('scene'),x=c.getContext('2d');let W=0,H=0,on=true,rain=0,rainT=0,night=0,nightT=0,last=0,T=0,nextFw=2.6,queue=[];
 let sd=11;const rnd=()=>(sd=(sd*16807)%2147483647)/2147483647;
 const RG=[0,1,2,3].map(i=>{const p=[rnd()*9,rnd()*9,rnd()*9,rnd()*9,rnd()*9];return u=>Math.max(0,.5+.3*Math.sin(u*(2.6+i*1.3)+p[0])+.16*Math.sin(u*(7+i*2.7)+p[1])+.08*Math.sin(u*(19+i*5)+p[2])+.04*Math.sin(u*47+p[3])+.02*Math.sin(u*113+p[4]))});
 const stars=Array.from({length:110},()=>[rnd(),rnd()*.52,rnd()*1.2+.3,rnd()*6]);
@@ -603,8 +890,9 @@ function draw(dt){
     else if(p.k==='g'){p.l-=dt*2.2;const gg=x.createRadialGradient(p.x,p.y,0,p.x,p.y,110*k);gg.addColorStop(0,`hsla(${p.hue},90%,80%,${Math.max(0,p.l)*.5})`);gg.addColorStop(1,'hsla(0,0%,100%,0)');x.fillStyle=gg;x.fillRect(p.x-110*k,p.y-110*k,220*k,220*k);if(p.l<=0)P.splice(i,1)}
     else if(p.k==='l'){p.y+=p.vy*dt;p.x+=Math.sin(T+p.ph)*8*dt;if(p.y<H*.2)p.l-=dt*.5;const s=p.s;x.fillStyle=`rgba(255,180,90,${.22*p.l})`;x.beginPath();x.arc(p.x,p.y,16*s,0,7);x.fill();x.fillStyle=`rgba(255,214,150,${.95*p.l})`;x.beginPath();x.moveTo(p.x-4*s,p.y+6*s);x.lineTo(p.x-5.5*s,p.y-6*s);x.quadraticCurveTo(p.x,p.y-9*s,p.x+5.5*s,p.y-6*s);x.lineTo(p.x+4*s,p.y+6*s);x.fill();if(p.l<=0||p.y<-20)P.splice(i,1)}
     else if(p.k==='p'){p.y+=p.vy*dt;p.a+=p.w*dt;p.x+=Math.sin(p.a)*14*dt;if(p.y>H+10){p.y=-10;p.x=Math.random()*W}x.save();x.translate(p.x,p.y);x.rotate(p.a);x.globalAlpha=.8;x.fillStyle=p.c;x.beginPath();x.ellipse(0,0,p.s,p.s*.55,0,0,7);x.fill();x.restore()}}
-  x.globalAlpha=1}
-function tick(now){if(!on)return;const dt=Math.min(.05,(now-last)/1000||0);last=now;T+=dt;night+=(nightT-night)*Math.min(1,dt*1.4);
+  x.globalAlpha=1;
+  if(rain>.02){x.fillStyle=`rgba(52,62,78,${.42*rain})`;x.fillRect(0,0,W,H);x.strokeStyle=`rgba(210,225,240,${.5*rain})`;x.lineWidth=1.1;x.beginPath();for(let i=0;i<150;i++){const rx=((i*97.3+T*260)%(W+120))-60,ry=((i*53.7+T*(900+i%5*90))%(H+40))-20;x.moveTo(rx,ry);x.lineTo(rx-5,ry+16)}x.stroke()}}
+function tick(now){if(!on)return;const dt=Math.min(.05,(now-last)/1000||0);last=now;T+=dt;night+=(nightT-night)*Math.min(1,dt*1.4);rain+=(rainT-rain)*Math.min(1,dt*1.6);if(rainT)nextFw=T+2;
   if(T>nextFw){rocket(.2+Math.random()*.6);if(night>.5&&Math.random()<.5)rocket(.2+Math.random()*.6);nextFw=T+(night>.5?.8+Math.random()*.9:2.6+Math.random()*2.4)}
   while(queue.length&&queue[0]<=T){queue.shift();rocket(.15+Math.random()*.7)}
   if(P.length>1100)P.splice(0,P.length-1100);draw(dt);requestAnimationFrame(tick)}
@@ -616,8 +904,248 @@ if('IntersectionObserver'in window)new IntersectionObserver(e=>{const was=on;on=
 $('fx-fw').addEventListener('click',()=>{show(9);if(!nightT){nightT=1;$('fx-night').setAttribute('aria-pressed','true')}});
 $('fx-rice').addEventListener('click',rice);$('fx-lan').addEventListener('click',lanterns);
 $('fx-night').addEventListener('click',e=>{nightT=nightT?0:1;e.currentTarget.setAttribute('aria-pressed',String(!!nightT))});
+$('fx-rain').addEventListener('click',e=>{rainT=rainT?0:1;e.currentTarget.setAttribute('aria-pressed',String(!!rainT))});
+window.sceneNight=v=>{nightT=v;$('fx-night').setAttribute('aria-pressed',String(!!v))};
 last=performance.now();requestAnimationFrame(tick);
 })();
+
+/* ---------- confronto fornitori ---------- */
+const OFF={'Location':[['Offerta A · scelta',"3'200",'Tenuta con giardino a lago, sala a vetri da 120 posti, esclusiva 15:00–02:00.','Piano pioggia compreso, nessun gradino.','Parcheggio limitato a 40 auto.',1],['Offerta B',"2'400",'Grotto con terrazza, vista parziale sul lago.','Prezzo più basso.','Sala interna da 80 posti: con la pioggia non ci stiamo.',0],['Offerta C',"5'800",'Villa storica sul lungolago, parco secolare.','La più scenografica.','Musica fino alle 23:00 e catering imposto.',0]],
+ 'Catering':[['Offerta A · scelta','85 a persona','Quattro portate servite, cucina sul posto, prova menu per quattro.','Alternative vegetariane vere, vini ticinesi.','Open bar a parte.',1],['Offerta B','72 a persona','Tre portate e buffet di dolci.','Risparmio di circa CHF 1\'300.','Niente prova menu, personale ridotto.',0],['Offerta C','118 a persona','Cinque portate con chef stellato.','Livello gastronomico più alto.','Porta il totale oltre il budget massimo.',0]],
+ 'Fotografo':[['Offerta A · scelta',"2'800",'Dieci ore, galleria online, album 30×30.','Stile reportage, consegna in sei settimane.','Secondo fotografo non compreso.',1],['Offerta B',"1'900",'Sei ore, solo file digitali.','Prezzo.','Non copre la festa né il taglio della torta.',0],['Offerta C',"4'200",'Due fotografi, dodici ore, album e stampe.','Copertura completa.','Fuori proporzione rispetto alle priorità.',0]],
+ 'Fiorista':[['Offerta A · scelta',"2'290",'Bouquet, arco, dieci centrotavola, tavolo sposi.','Riuso dei fiori del rito in sala.','Peonie soggette a stagione: rose da giardino come riserva.',1],['Offerta B',"1'650",'Composizioni più piccole, fiori misti.','Prezzo.','Arco solo con verde.',0],['Offerta C',"3'900",'Installazione sospesa in sala.','Effetto scenico.','I fiori sono priorità 3 su 5.',0]],
+ 'Musica':[['Offerta A · scelta',"1'800",'DJ con impianto audio e luci, cena e festa.','Conosce la tenuta, incontro preliminare.','Nessuna parte dal vivo la sera.',1],['Offerta B',"1'200",'DJ senza luci, quattro ore.','Prezzo.','Finisce all\'una, luci da noleggiare.',0],['Offerta C',"4'600",'Band di sei elementi e DJ.','Energia dal vivo.','Supera il budget della categoria di oltre il doppio.',0]]};
+function offers(k){$('otabs').innerHTML=Object.keys(OFF).map(n=>`<button class="btn${n===k?' on':''}" type="button" data-o="${n}">${n}</button>`).join('');
+  $('offs').innerHTML=OFF[k].map(o=>`<div class="off${o[5]?' win':''}"><small>${o[0]}</small><b class="num">CHF ${o[1]}</b><p>${o[2]}</p><p><i>A favore.</i> ${o[3]}</p><p><i>Contro.</i> ${o[4]}</p></div>`).join('')}
+$('otabs').addEventListener('click',e=>{if(e.target.dataset.o)offers(e.target.dataset.o)});offers('Location');
+
+/* ---------- acconti e saldi ---------- */
+const SUP=[['Location',3600,'20 apr',1,0],['Catering e bevande',17712,'9 giu',1,0],['Pasticceria',918,'9 giu',0,0],['Fiorista',2290,'9 giu',1,0],['Noleggi, luci e stampati',4029,'20 apr',1,0],['Fotografo',2800,'9 giu',1,0],['Videomaker',1900,'9 giu',1,0],['Photo booth',650,'9 giu',0,0],['DJ',1800,'9 giu',1,0],['Duo violino e chitarra',800,'9 giu',0,0],['Celebrante',900,'20 apr',1,0],['Navetta e auto',1550,'9 giu',0,0],['Trucco e acconciatura',550,'19 giu',0,0],['Suite e pratica civile',680,'20 apr',0,0],['Abiti, accessori e fedi',5900,'20 apr',1,1],['Wedding planner',4500,'9 giu',1,0]];
+function pay(){const tot=SUP.reduce((s,x)=>s+x[1],0),paid=SUP.reduce((s,x)=>s+Math.round(x[1]*.3)*x[3]+(x[1]-Math.round(x[1]*.3))*x[4],0);
+  $('payt').innerHTML='<tr><th>Fornitore</th><th>Contratto</th><th>Acconto 30%</th><th>Saldo</th><th>Scadenza saldo</th></tr>'+SUP.map((x,i)=>{const a=Math.round(x[1]*.3);return `<tr><td>${x[0]}</td><td>${f(x[1])}</td><td><label><input type="checkbox" id="pa${i}" data-i="${i}" data-c="3" ${x[3]?'checked':''}> ${f(a)}</label></td><td><label><input type="checkbox" id="ps${i}" data-i="${i}" data-c="4" ${x[4]?'checked':''}> ${f(x[1]-a)}</label></td><td>${x[2]} 2027</td></tr>`}).join('');
+  $('pg-paid').textContent=f(paid);$('pg-tot').textContent=f(tot);$('pg-pc').textContent=Math.round(paid/tot*100);$('pg-bar').style.width=(paid/tot*100)+'%'}
+$('payt').addEventListener('change',e=>{const d=e.target.dataset;if(d.i===undefined)return;SUP[d.i][d.c]=e.target.checked?1:0;if(d.c==='4'&&e.target.checked)SUP[d.i][3]=1;pay()});pay();
+
+/* ---------- checklist ---------- */
+const CK=[['12 mesi prima',['Definire budget e priorità con gli sposi','Prima lista degli invitati','Scegliere data e location']],['10 mesi prima',['Confermare catering','Confermare fotografo e video','Confermare DJ e duo']],['8 mesi prima',['Abito della sposa','Celebrante e traccia del rito','Progetto floreale']],['6 mesi prima',['Partecipazioni in stampa','Prenotare navetta e auto','Alloggi per gli ospiti dall\'Italia']],['4 mesi prima',['Spedire gli inviti','Fedi nuziali','Abito dello sposo']],['2 mesi prima',['Prova menu','Prova trucco e acconciatura','Pratica di stato civile']],['1 mese prima',['Raccogliere le conferme','Disposizione dei tavoli','Scaletta musicale']],['Ultima settimana',['Numeri definitivi al catering','Saldi ai fornitori','Decisione sul piano pioggia','Consegna del programma a tutti i fornitori']]];
+let ckS={};try{ckS=JSON.parse(localStorage.getItem('wed-ck')||'null')||{}}catch(e){}
+if(!Object.keys(ckS).length)CK.slice(0,3).forEach((g,i)=>g[1].forEach((_,j)=>ckS[i+'-'+j]=1));
+function chk(){const n=CK.reduce((s,g)=>s+g[1].length,0),d=Object.values(ckS).filter(Boolean).length;
+  $('chk').innerHTML=CK.map((g,i)=>`<div><b>${g[0]}</b>${g[1].map((t,j)=>`<label><input type="checkbox" id="ck${i}-${j}" data-k="${i}-${j}" ${ckS[i+'-'+j]?'checked':''}><span>${t}</span></label>`).join('')}</div>`).join('');
+  $('ck-n').textContent=d;$('ck-t').textContent=n;$('ck-bar').style.width=(d/n*100)+'%';if(d===n)burst(.5,.5)}
+$('chk').addEventListener('change',e=>{const k=e.target.dataset.k;if(!k)return;ckS[k]=e.target.checked?1:0;try{localStorage.setItem('wed-ck',JSON.stringify(ckS))}catch(e){}chk()});chk();
+
+/* ---------- fornitori reali, richieste, confronto ---------- */
+const KC={loc:'Location',cat:'Catering',fio:'Fiori',fot:'Foto e video',mus:'Musica',tor:'Torta',tra:'Trasporti',abi:'Abiti',ent:'Enti utili'};
+const TW={Ascona:[150,250],Locarno:[232,222],Minusio:[292,196],Tenero:[352,180],Bellinzona:[560,130],Lugano:[470,400]};
+// [categoria, nome, indirizzo, località, telefono, email, sito, fonte]
+const SP=[
+['loc','Giardino Lago','Via alla Riva 83a, 6648 Minusio','Minusio','+41 91 786 95 95','','https://www.giardinohotels.ch','ascona-locarno.com'],
+['loc','Villa Jelmini Events','Via Stazione 10, 6598 Tenero','Tenero','+41 91 735 60 11','','https://www.matasci-vini.ch','ascona-locarno.com'],
+['loc','Hotel Ascona','Via Signor in Croce 1, 6612 Ascona','Ascona','+41 91 785 15 23','booking@hotel-ascona.ch','https://www.hotel-ascona.ch','meetings.ticino.ch'],
+['cat','MS Catering Ticino','Via Franco Zorzi 20, Bellinzona','Bellinzona','+41 91 224 81 89','info@mscatering.ch','https://mscatering.ch','pagina Facebook'],
+['cat','Convivium Catering','Strada di Pregassona 54, Lugano','Lugano','+41 76 376 92 63','preventivi@conviviumcatering.ch','https://conviviumcatering.ch','sito'],
+['cat','Verde Basilico','Locarnese','Locarno','+41 76 489 75 72','info@verde-basilico.ch','https://verde-basilico.ch','sito'],
+['cat','Carlo Stroppini Gourmet & Catering','Via Cantonale 9, Gnosca, 6525 Bellinzona','Bellinzona','','','https://www.matrimonio.com/catering-matrimoni/carlo-stroppini-gourmet-&-catering--e276688','matrimonio.com'],
+['fio','Fior da Lisa','Via Buonamano 2, 6612 Ascona','Ascona','+41 91 791 65 45','','https://fiordalisa.ch','local.ch'],
+['fio','Fiori Mela','Via Luigi Lavizzari 2, 6600 Locarno','Locarno','+41 91 751 82 76','','http://www.fiorimela.ch','local.ch'],
+['fio','Florambiente','Piazza Muraccio, 6600 Locarno','Locarno','+41 91 751 72 31','info@florambiente.ch','http://www.florambiente.ch','local.ch'],
+['fio','Hanami fiori&deco','Via Vallemaggia 4, 6600 Locarno','Locarno','+41 91 840 15 15','info@hanamifiorideco.ch','https://www.hanamifiorideco.ch','sito'],
+['fio','Atelier Fabiola Fiori','Via Marcacci 9, Locarno','Locarno','+41 76 348 65 62','info@gamg.ch','https://www.atelierfabiola.ch/fiori/','sito'],
+['fot','Foto e Arte','Locarno','Locarno','+41 91 743 42 07','info@fotoearte.ch','https://www.fotoearte.ch','sito'],
+['fot','Ralph Heksch Fotografo','Via Vincenzo d\'Alberti 5, 6600 Locarno','Locarno','+41 79 739 03 40','ralph@heksch-fotografo.ch','https://www.heksch-fotografo.ch','sito'],
+['fot','Fotolive70','Locarno','Locarno','','','https://www.matrimonio.com/fotografo-matrimonio/ticino','matrimonio.com'],
+['fot','Albertoni Photography','Ticino','','+41 79 602 30 39','info@albertonikatia.com','https://albertonikatia.com','sito'],
+['fot','Sharon Scimè Photography','Lugano','Lugano','','contact@sharonscime.com','https://www.sharonscime.com','sito'],
+['fot','Sofia Cambin','Lugano e Ticino','Lugano','+41 76 734 68 40','ciao@sofiacambin.ch','https://sofiacambin.ch','sito'],
+['mus','Amélie & Alex','Riva Antonio Caccia 7, 6900 Lugano','Lugano','+39 377 1492307','alex.fois@me.com','https://www.amelie-alex.com','sito'],
+['mus','Dj Magix','Lugano','Lugano','','','https://www.matrimonio.com/musica-matrimonio/ticino','matrimonio.com'],
+['mus','Roberto Barassi Music Live','Ticino','','','','https://www.matrimonio.com/musica-matrimonio/ticino','matrimonio.com'],
+['tor','Sweet Cupcakes','Via Vallemaggia 95, 6600 Solduno','Locarno','','','https://meetings.ticino.ch/it/plan/weddings/best-day.html','meetings.ticino.ch'],
+['tra','Mattei Viaggi','Locarno','Locarno','','','https://www.matrimonio.com/noleggio-autobus/ticino','matrimonio.com'],
+['tra','Autolinee Svizzere Private','Ticino','','','','https://autolineesvizzere.ch/noleggio-bus-matrimoni-eventi-ticino','sito'],
+['abi','Aramia','Locarno','Locarno','+41 78 828 81 79','info@aramia.ch','https://www.aramia.ch','sito'],
+['ent','Ascona-Locarno Turismo, matrimoni','Via Bartolomeo Papio 5, 6612 Ascona','Ascona','+41 91 759 76 42','','https://www.ascona-locarno.com/it/attualita/wedding','sito'],
+['ent','Stato civile di Locarno','Via della Posta, Locarno','Locarno','+41 91 816 15 31','di-usc.locarno@ti.ch','https://www4.ti.ch/di/spop/stato-civile/','ti.ch'],
+['ent','Comune di Ascona, matrimoni','Piazza San Pietro 1, 6612 Ascona','Ascona','+41 91 759 80 00','cancelleria@ascona.ch','https://www.ascona.ch/IT/Celebrazione-matrimoni-ace59600','ascona.ch']];
+const DEF={loc:'Affitto in esclusiva per circa 100 invitati, dalle 15:00 alle 02:00. Spazio all\'aperto per il rito, area aperitivo, sala al coperto per la cena e la festa. Chiedo capienza al chiuso in caso di pioggia, orari per la musica, parcheggi, accessibilità senza gradini.',
+ cat:'Aperitivo di benvenuto a buffet, menu servito a quattro portate, bevande a tavola con vini ticinesi, brindisi, open bar di due ore, spuntino di mezzanotte. Menu speciali: 5 vegetariani o vegani, 2 senza glutine, 1 senza lattosio, 1 senza frutta a guscio, menu bimbi. Sei pasti per lo staff. Chiedo prezzo a persona, personale incluso e prova menu.',
+ fio:'Bouquet della sposa, cinque fiori all\'occhiello, dieci centrotavola, allestimento del tavolo degli sposi, arco e corsia per il rito da riusare in sala. Peonie, rose da giardino, eucalipto.',
+ fot:'Servizio fotografico di dieci ore, dai preparativi al taglio della torta, galleria online e album 30×30. Facoltativo: video con film breve di cinque minuti.',
+ mus:'DJ con impianto audio e luci per cena e festa fino alle 02:00. Facoltativo: duo violino e chitarra per il rito, 45 minuti.',
+ tor:'Torta nuziale a tre piani per circa 100 persone, crema e lamponi, fiori freschi. Consegna in tenuta alle 18:00.',
+ tra:'Navetta con bus da 50 posti: andata dalla stazione di Locarno con fermata a Minusio, due rientri alle 00:45 e alle 02:00. Facoltativo: auto con autista per gli sposi, quattro ore.',
+ abi:'Appuntamento per abito da sposa con sartoria inclusa e abito completo per lo sposo. Chiedo fasce di prezzo e tempi di consegna.',
+ ent:''};
+const REF={loc:3600,cat:17712,fio:2290,fot:2800,mus:1800,tor:918,tra:1550,abi:5900};
+let dCat='all',dTown='',selS=new Set(),sent={};
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function vis(){return SP.map((x,i)=>({x,i})).filter(({x})=>(dCat==='all'||x[0]===dCat)&&(!dTown||x[3]===dTown))}
+function dirR(){
+  $('dcat').innerHTML=[['all','Tutte']].concat(Object.entries(KC)).map(([k,n])=>`<button class="btn${k===dCat?' on':''}" type="button" data-k="${k}">${n} · ${k==='all'?SP.length:SP.filter(x=>x[0]===k).length}</button>`).join('');
+  const cnt={};SP.forEach(x=>{if((dCat==='all'||x[0]===dCat)&&x[3])cnt[x[3]]=(cnt[x[3]]||0)+1});
+  $('tmap').innerHTML=`<path d="M0 330 L60 300 110 268 150 268 196 240 250 236 300 214 362 196 384 206 330 232 286 262 220 300 170 350 120 400 80 470 0 470Z" fill="#9fc3c6" stroke="#fff" stroke-width="4"/><path d="M400 430 Q440 396 500 420 T600 440 Q560 470 500 452 T400 470Z" fill="#9fc3c6" stroke="#fff" stroke-width="3"/>
+  <polygon points="0,0 0,90 90,40 170,110 250,30 330,90 420,0" fill="#c5d3c6"/><polygon points="430,300 500,250 560,300 640,240 720,300 720,330 430,330" fill="#c5d3c6" opacity=".7"/>
+  <text x="40" y="440" class="zs" font-style="italic">Lago Maggiore</text><text x="560" y="462" class="zs" font-style="italic">Lago di Lugano</text><text x="610" y="40" class="zs">Nord ↑</text>`+
+  Object.entries(TW).map(([t,[px,py]])=>{const n=cnt[t]||0;return `<g class="tp${dTown===t?' on':''}" data-t="${t}" tabindex="0" role="button" aria-label="${t}: ${n} fornitori"><circle cx="${px}" cy="${py}" r="${n?16+Math.min(n,10)*1.6:10}" ${n?'':'opacity=".35"'}/><text x="${px}" y="${py}">${n||''}</text><text class="lb" x="${px}" y="${py-34}">${t}</text></g>`}).join('');
+  const v=vis();$('d-n').textContent=v.length;$('d-sel').textContent=selS.size;
+  $('dir').innerHTML=v.length?v.map(({x,i})=>`<div class="sup${selS.has(i)?' sel':''}"><small>${KC[x[0]]}</small><h4>${esc(x[1])}</h4><span>${esc(x[2])}</span>${x[4]?`<span>Tel. <a href="tel:${x[4].replace(/\s/g,'')}">${x[4]}</a></span>`:''}${x[5]?`<span>${x[5]}</span>`:'<span class="no">Email non trovata: usa il sito o il telefono</span>'}<span><a href="${x[6]}">Sito o scheda</a> · <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(x[1]+' '+x[2])}">Apri in Google Maps</a></span><span class="muted">Fonte: ${x[7]}</span>${x[0]==='ent'?'':`<label><input type="checkbox" id="sp${i}" data-i="${i}" ${selS.has(i)?'checked':''}> Chiedi un preventivo</label>`}</div>`).join(''):'<p class="muted">Nessun fornitore con questi filtri. Togli il filtro per località o scegli un\'altra categoria.</p>';
+  mails()}
+$('dcat').addEventListener('click',e=>{if(e.target.dataset.k){dCat=e.target.dataset.k;dirR()}});
+const tpk=e=>{const g=e.target.closest('.tp');if(g&&(e.type==='click'||e.key==='Enter'||e.key===' ')){e.preventDefault();dTown=dTown===g.dataset.t?'':g.dataset.t;dirR()}};
+$('tmap').addEventListener('click',tpk);$('tmap').addEventListener('keydown',tpk);
+$('dir').addEventListener('change',e=>{const i=e.target.dataset.i;if(i===undefined)return;e.target.checked?selS.add(+i):selS.delete(+i);dirR()});
+$('d-all').addEventListener('click',()=>{vis().forEach(({x,i})=>{if(x[0]!=='ent')selS.add(i)});dirR()});
+$('d-none').addEventListener('click',()=>{selS.clear();dirR()});
+function copy(t,el,ok){const done=()=>{el.textContent=ok};const fb=()=>{const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');done()}catch(e){el.textContent='Copia non riuscita: seleziona il testo a mano.'}a.remove()};
+  try{navigator.clipboard.writeText(t).then(done,fb)}catch(e){fb()}}
+$('d-copy').addEventListener('click',()=>{const m=[...selS].map(i=>SP[i][5]).filter(Boolean);if(!m.length){$('d-msg').textContent='Nessun indirizzo da copiare: seleziona almeno un fornitore con email.';return}copy(m.join('; '),$('d-msg'),`${m.length} indirizzi copiati. Incollali nel campo Ccn della tua posta.`)});
+$('f-cats').innerHTML=Object.keys(REF).map(k=>`<label for="fd-${k}" class="w">${KC[k]}<textarea id="fd-${k}">${esc(DEF[k])}</textarea></label><label for="fb-${k}">Budget indicativo per ${KC[k].toLowerCase()}, in CHF<input id="fb-${k}" type="number" min="0" placeholder="Facoltativo"></label>`).join('');
+const fd=d=>{if(!d)return'';const [y,m,g]=d.split('-');return `${+g} ${['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'][m-1]} ${y}`};
+const TX={it:{hi:'Buongiorno,',in:(n,r)=>`sono ${n}, ${r.toLowerCase()}. Sto organizzando un matrimonio e vorrei ricevere un vostro preventivo.`,ev:'Dati dell\'evento',ask:'Cosa chiediamo',bud:'Budget indicativo',inc:'Nel preventivo vi chiedo di indicare: prezzo totale IVA inclusa, cosa è compreso, eventuali supplementi, acconto, condizioni di annullamento e disponibilità per la data.',by:'Vi sarei grato di una risposta entro il',sop:'Se possibile, vorrei fissare un sopralluogo o un incontro.',th:'Grazie e cordiali saluti',sub:'Richiesta di preventivo per matrimonio'},
+ de:{hi:'Guten Tag,',in:(n,r)=>`mein Name ist ${n}, ich bin ${r}. Ich organisiere eine Hochzeit und bitte Sie um eine Offerte.`,ev:'Angaben zum Anlass',ask:'Unsere Anfrage',bud:'Richtbudget',inc:'Bitte geben Sie in der Offerte an: Gesamtpreis inkl. MwSt., enthaltene Leistungen, allfällige Zuschläge, Anzahlung, Annullierungsbedingungen und Verfügbarkeit am Datum.',by:'Ich bitte um Ihre Antwort bis zum',sop:'Gerne würde ich einen Besichtigungs- oder Gesprächstermin vereinbaren.',th:'Vielen Dank und freundliche Grüsse',sub:'Offertanfrage für eine Hochzeit'},
+ en:{hi:'Good morning,',in:(n,r)=>`my name is ${n}, ${r.toLowerCase()}. I am planning a wedding and would like to receive your quote.`,ev:'Event details',ask:'What we need',bud:'Indicative budget',inc:'In your quote please state: total price including VAT, what is included, any surcharges, deposit, cancellation terms and availability on the date.',by:'I would appreciate your reply by',sop:'If possible, I would like to arrange a site visit or a meeting.',th:'Thank you and kind regards',sub:'Wedding quote request'}};
+function mailOf(i){const x=SP[i],v=id=>$(id).value.trim(),L=TX.it,n=v('f-nome')||'[Il tuo nome]',d=fd(v('f-data'));
+  const sub=`${L.sub}, ${d}, ${KC[x[0]].toLowerCase()}`;
+  const ev=[`Data: ${d}${v('f-alt')?` (alternative: ${v('f-alt')})`:''}`,`Luogo: ${v('f-luogo')}`,`Invitati: ${v('f-inv')} adulti e ${v('f-bim')} bambini, più i 2 sposi`,`Rito: ${v('f-rito')}, alle ${v('f-ora')}`,`Fine della festa: ${v('f-fine')}`,`Stile: ${v('f-stile')}`].map(t=>'- '+t).join('\n');
+  const b=v('fb-'+x[0]);
+  const body=[L.hi,'',L.in(n,v('f-ruolo')||'Wedding planner'),'',L.ev+':',ev,'',L.ask+':',v('fd-'+x[0]),b?`\n${L.bud}: CHF ${f(+b)}`:'','',L.inc,/^Sì/.test(v('f-sop'))?L.sop:'',v('f-note'),`${L.by} ${fd(v('f-scad'))}.`,'',L.th,n,v('f-tel'),v('f-mail')].filter((t,j,a)=>!(t===''&&a[j-1]==='')).join('\n').replace(/\n{3,}/g,'\n\n');
+  return{sub,body}}
+function mails(){const ids=[...selS].sort((a,b)=>a-b);
+  $('mails').innerHTML=ids.length?ids.map(i=>{const x=SP[i],m=mailOf(i),st=sent[i]||0;return `<div class="mail"><div class="hd"><b>${esc(x[1])} · ${KC[x[0]]}</b><span>${x[5]||'<span class="up">Email non trovata: scrivi dal sito o telefona</span>'}</span></div><div><b>Oggetto:</b> ${esc(m.sub)}</div><pre id="mb${i}">${esc(m.body)}</pre><div class="btns"><button class="btn" type="button" data-cp="${i}">Copia oggetto e testo</button>${x[5]?`<a class="btn" href="mailto:${x[5]}?subject=${encodeURIComponent(m.sub)}&body=${encodeURIComponent(m.body)}">Apri nella posta</a>`:''}<button class="btn${st?' on':''}" type="button" data-st="${i}">${['Da inviare','Inviata','Risposta ricevuta'][st]}</button><span class="muted" id="mm${i}"></span></div></div>`}).join(''):'<p class="muted">Nessun fornitore selezionato. Spunta "Chiedi un preventivo" nelle schede del punto 1.</p>'}
+$('mails').addEventListener('click',e=>{const d=e.target.dataset;if(d.cp!==undefined){const m=mailOf(+d.cp);copy(`Oggetto: ${m.sub}\n\n${m.body}`,$('mm'+d.cp),'Copiato.')}else if(d.st!==undefined){sent[d.st]=((sent[d.st]||0)+1)%3;mails()}});
+$('rq').addEventListener('input',mails);$('rq').addEventListener('submit',e=>e.preventDefault());
+/* confronto prezzi */
+let Q=[['fot','Fotografo A',2800,'10 ore, galleria, album',1],['fot','Fotografo B',1900,'6 ore, solo file',1],['fot','Fotografo C',4200,'2 fotografi, 12 ore, album',1],['fio','Fiorista A',2290,'Bouquet, arco, 10 centrotavola',1],['fio','Fiorista B',1650,'Composizioni ridotte',1]];
+try{const sv=JSON.parse(localStorage.getItem('wed-q')||'null');if(Array.isArray(sv))Q=sv}catch(e){}
+$('c-cat').innerHTML=Object.keys(REF).map(k=>`<option value="${k}">${KC[k]}</option>`).join('');
+const cl=()=>{$('c-list').innerHTML=SP.filter(x=>x[0]===$('c-cat').value).map(x=>`<option value="${esc(x[1])}">`).join('')};$('c-cat').addEventListener('change',cl);cl();
+function cmp(){try{localStorage.setItem('wed-q',JSON.stringify(Q))}catch(e){}
+  const inv=+$('inv').value;let h='<tr><th>Fornitore</th><th>Comprende</th><th>Prezzo CHF</th><th>Per invitato</th><th>Rispetto al preventivo</th><th></th></tr>';
+  Object.keys(REF).forEach(k=>{const rows=Q.map((q,i)=>({q,i})).filter(r=>r.q[0]===k).sort((a,b)=>a.q[2]-b.q[2]);if(!rows.length)return;
+    const avg=rows.reduce((s,r)=>s+r.q[2],0)/rows.length;
+    h+=`<tr><td colspan="6" style="background:var(--mist)"><b>${KC[k]}</b> · voce del preventivo CHF ${f(REF[k])} · media delle offerte CHF ${f(avg)} · ${rows.length} offerte</td></tr>`+rows.map((r,j)=>{const d=r.q[2]-REF[k];return `<tr class="${j===0&&rows.length>1?'best':''}${r.q[4]?' ex':''}"><td>${esc(r.q[1])}${j===0&&rows.length>1?' <span class="lv b">Più conveniente</span>':''}</td><td>${esc(r.q[3])}</td><td>${f(r.q[2])}</td><td>${f(r.q[2]/inv)}</td><td class="${d>0?'up':'dn'}">${d>0?'+':d<0?'−':''}${f(Math.abs(d))} (${d>0?'+':d<0?'−':''}${Math.abs(d/REF[k]*100).toFixed(0)}%)</td><td><button class="btn" type="button" data-del="${r.i}" aria-label="Elimina ${esc(r.q[1])}">Elimina</button></td></tr>`}).join('')});
+  $('cmp').innerHTML=Q.length?h:'<tr><td>Nessuna offerta inserita. Aggiungi la prima con il modulo qui sopra.</td></tr>'}
+$('c-add').addEventListener('click',()=>{const n=$('c-sup').value.trim(),p=+$('c-pr').value;if(!n||!(p>0)){$('c-msg').textContent='Scrivi il nome del fornitore e un prezzo maggiore di zero.';return}Q.push([$('c-cat').value,n,p,$('c-inc').value.trim(),0]);$('c-sup').value='';$('c-pr').value='';$('c-inc').value='';$('c-msg').textContent=`Offerta di ${n} aggiunta.`;cmp()});
+$('cmp').addEventListener('click',e=>{const d=e.target.dataset.del;if(d!==undefined){Q.splice(+d,1);cmp()}});
+$('inv').addEventListener('input',cmp);
+dirR();cmp();
+
+/* ---------- mappe come video ---------- */
+function video(svgId,plId,stId){const svg=$(svgId),path=$(svgId+'r'),map=svg.closest('.map');const am=svg.querySelector('animateMotion');if(am)am.parentNode.remove();
+  const lake=[...svg.querySelectorAll('path,rect')].find(e=>e.getAttribute('fill')==='#9fc3c6');
+  svg.insertAdjacentHTML('afterbegin',`<defs><linearGradient id="${svgId}lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9dadb"/><stop offset="1" stop-color="#4f8c97"/></linearGradient><filter id="${svgId}sh"><feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#0f2230" flood-opacity=".3"/></filter><radialGradient id="${svgId}vg"><stop offset=".6" stop-color="#0f2230" stop-opacity="0"/><stop offset="1" stop-color="#0f2230" stop-opacity=".22"/></radialGradient></defs>`);
+  if(lake){lake.setAttribute('fill',`url(#${svgId}lg)`);const b=lake.getBBox();let w='<g>';for(let i=0;i<7;i++)w+=`<line class="wv" x1="${b.x+30+i*((b.width-90)/7)}" y1="${b.y+b.height*(.35+.09*(i%5))}" x2="${b.x+70+i*((b.width-90)/7)}" y2="${b.y+b.height*(.35+.09*(i%5))}"/>`;lake.insertAdjacentHTML('afterend',w+'</g>')}
+  svg.querySelectorAll('rect[stroke],polygon[fill="#b9486b"]').forEach(e=>e.setAttribute('filter',`url(#${svgId}sh)`));
+  path.insertAdjacentHTML('afterend',`<rect width="720" height="420" fill="url(#${svgId}vg)" pointer-events="none"/><g id="${svgId}me" pointer-events="none"><circle class="me-h" r="14"/><circle class="me" r="9"/></g>`);
+  const me=$(svgId+'me'),L=path.getTotalLength(),pins=[...svg.querySelectorAll('.pin')];
+  const sl=pins.map(p=>{const c=p.querySelector('circle'),cx=+c.getAttribute('cx'),cy=+c.getAttribute('cy');let best=0,bd=1e9;for(let l=0;l<=L;l+=4){const q=path.getPointAtLength(l),d=(q.x-cx)**2+(q.y-cy)**2;if(d<bd){bd=d;best=l}}return best});
+  const old=$(plId),pb=old.cloneNode(true);old.replaceWith(pb);pb.textContent='Riproduci come un video';
+  pb.parentNode.insertAdjacentHTML('afterend',`<div class="vid"><input type="range" id="${svgId}sc" min="0" max="1000" value="0" aria-label="Avanzamento del percorso"><span id="${svgId}tm">0%</span></div>`);
+  const sc=$(svgId+'sc');let u=0,playing=false,pause=0,next=0,last=0;
+  function put(){const p=path.getPointAtLength(u*L);me.setAttribute('transform',`translate(${p.x},${p.y})`);const z=1+.9*Math.sin(Math.min(1,Math.max(0,u))*Math.PI)**.5*(playing?1:0),w=720/z,h=420/z;svg.setAttribute('viewBox',`${Math.max(0,Math.min(720-w,p.x-w/2))} ${Math.max(0,Math.min(420-h,p.y-h/2))} ${w} ${h}`);sc.value=Math.round(u*1000);$(svgId+'tm').textContent=Math.round(u*100)+'%'}
+  function stop(){playing=false;map.classList.remove('cine');pb.textContent=u>=1?'Rivedi il video':'Riprendi il video';put()}
+  function tick(t){if(!playing)return;const dt=Math.min(.05,(t-last)/1000);last=t;if(pause>0){pause-=dt}else{u+=dt/11;while(next<sl.length&&u*L>=sl[next]-2){pins[next].dispatchEvent(new MouseEvent('click',{bubbles:true}));pause=1.5;next++}}
+    if(u>=1){u=1;stop();return}put();requestAnimationFrame(tick)}
+  pb.addEventListener('click',()=>{if(playing){stop();return}if(u>=1){u=0}next=sl.findIndex(l=>l>u*L+2);if(next<0)next=sl.length;if(RM){u=1;put();return}playing=true;map.classList.add('cine');pb.textContent='Pausa';last=performance.now();requestAnimationFrame(tick)});
+  sc.addEventListener('input',()=>{playing=false;map.classList.remove('cine');u=sc.value/1000;pb.textContent='Riprendi il video';put()});put()}
+video('map1','pl1');video('map2','pl2');
+
+/* ---------- stato condiviso: risposte ---------- */
+let RS={};try{RS=JSON.parse(localStorage.getItem('wed-rs')||'null')||{}}catch(e){}
+function saveSt(){const m={};all().forEach(s=>m[s.n]=s.st);try{localStorage.setItem('wed-st',JSON.stringify(m));localStorage.setItem('wed-rs',JSON.stringify(RS))}catch(e){}cloudPush()}
+{const r0=rsvp;rsvp=function(){r0();saveSt();dash()};const p0=pay;pay=function(){p0();dash()};const c0=chk;chk=function(){c0();dash()}}
+
+/* ---------- inviti ---------- */
+const F={co:'\'Cormorant Garamond\',serif',pf:'\'Playfair Display\',serif',gv:'\'Great Vibes\',cursive',ci:'\'Cinzel\',serif',jo:'\'Josefin Sans\',sans-serif',da:'\'Dancing Script\',cursive',pa:'\'Parisienne\',cursive',mo:'\'Montserrat\',sans-serif',it:'\'Italiana\',serif',bo:'\'Bodoni Moda\',serif'};
+// nome, sfondo, inchiostro, accento, font titolo, font testo, decoro, animazione, grandezza titolo
+const TP=[['Peonia classica','#fbf4ee','#3a2a2e','#c24a72','co','jo','sprig','petals',1.15],['Lago al tramonto','linear-gradient(180deg,#2b3f63,#c7798a 55%,#f4c79a)','#ffffff','#fde7c8','it','jo','mount','waves',1.1],['Oro e avorio','#f8f3e6','#3b3220','#b08a3e','ci','co','frame','sparkle',.82],['Notte stellata','linear-gradient(180deg,#0b1730,#1d2f5c)','#f3f1e8','#e3c88f','pf','jo','stars','stars',1],['Botanico salvia','#e9efe6','#24382c','#5f8a6c','jo','jo','sprig','leaves',.9],['Minimal nero','#ffffff','#111111','#111111','mo','mo','line','none',.72],['Art déco','#141414','#f1e3bd','#d4af37','ci','jo','deco','sparkle',.82],['Acquerello rosa','radial-gradient(circle at 30% 20%,#fbd5df,#fdf1ee 60%,#f7dfe6)','#5a2b3c','#c24a72','pa','co','none','petals',1.35],['Rustico kraft','#d9c3a0','#3d2c1c','#7a5a35','jo','jo','frame','leaves',.9],['Mediterraneo','#fdfdfb','#17406d','#2f72b8','pf','jo','wave','waves',1],['Lavanda','#efeaf7','#3d2f5c','#8a6fc0','da','jo','sprig','petals',1.3],['Bordeaux velluto','linear-gradient(160deg,#4a0f1f,#7a1c33)','#f6e7d2','#e3c88f','bo','co','frame','sparkle',.95],['Terracotta boho','#f3e2d3','#5a2f1c','#c0623a','it','jo','sun','leaves',1.1],['Verde smeraldo','linear-gradient(160deg,#0d3b2e,#145943)','#f4efdf','#e3c88f','ci','co','deco','fireflies',.82],['Champagne','linear-gradient(180deg,#f6ead3,#e9d5ad)','#4a3b22','#a98545','gv','co','none','bubbles',1.5],['Moderno a blocchi','linear-gradient(90deg,#1f5560 38%,#f4efe6 38%)','#14323d','#c24a72','mo','mo','none','confetti',.7],['Giardino segreto','linear-gradient(180deg,#16281f,#24402f)','#f1eadb','#dc9db3','co','jo','sprig','fireflies',1.15],['Azzurro polvere','#dde8ef','#28435a','#5f8aa6','pa','jo','line','snow',1.35],['Romantico','#fde9ee','#6b2338','#e0577f','da','jo','none','hearts',1.3],['Tipografico','#f4f1ea','#1a1a1a','#c24a72','bo','mo','line','none',1.25],['Alpi e lago','linear-gradient(180deg,#e8eef2,#c9d8e2)','#22384a','#3f6f8f','jo','jo','mount','snow',.9],['Limoni','#fffbe2','#2f4a1c','#e0b100','pf','jo','sun','leaves',1],['Bianco su bianco','#fafafa','#6a6a6a','#bdbdbd','it','jo','frame','sparkle',1.1],['Tramonto corallo','linear-gradient(160deg,#ff8a70,#ffc59a)','#4a1d14','#ffffff','gv','jo','wave','bubbles',1.5]];
+const ORN={none:c=>'',line:c=>`<line x1="60" y1="60" x2="440" y2="60" stroke="${c}"/><line x1="60" y1="640" x2="440" y2="640" stroke="${c}"/>`,
+ frame:c=>`<rect x="26" y="26" width="448" height="648" fill="none" stroke="${c}" stroke-width="2"/><rect x="38" y="38" width="424" height="624" fill="none" stroke="${c}" stroke-width=".8"/>`,
+ deco:c=>`<g fill="none" stroke="${c}" stroke-width="1.6"><rect x="30" y="30" width="440" height="640"/><path d="M30 110 L110 30M30 150 L150 30M470 110 L390 30M470 150 L350 30M30 590 L110 670M30 550 L150 670M470 590 L390 670M470 550 L350 670"/><path d="M250 70 l16 22 -16 22 -16 -22z M250 586 l16 22 -16 22 -16 -22z"/></g>`,
+ sprig:c=>`<g fill="none" stroke="${c}" stroke-width="2" stroke-linecap="round"><path d="M250 46 v70M250 584 v70"/><g fill="${c}" stroke="none" opacity=".85"><ellipse cx="232" cy="66" rx="16" ry="6" transform="rotate(35 232 66)"/><ellipse cx="268" cy="66" rx="16" ry="6" transform="rotate(-35 268 66)"/><ellipse cx="234" cy="94" rx="13" ry="5" transform="rotate(35 234 94)"/><ellipse cx="266" cy="94" rx="13" ry="5" transform="rotate(-35 266 94)"/><ellipse cx="232" cy="634" rx="16" ry="6" transform="rotate(-35 232 634)"/><ellipse cx="268" cy="634" rx="16" ry="6" transform="rotate(35 268 634)"/><ellipse cx="234" cy="606" rx="13" ry="5" transform="rotate(-35 234 606)"/><ellipse cx="266" cy="606" rx="13" ry="5" transform="rotate(35 266 606)"/></g></g>`,
+ wave:c=>`<g fill="none" stroke="${c}" stroke-width="2"><path d="M40 70 q26 -22 52 0 t52 0 t52 0 t52 0 t52 0 t52 0 t52 0 t52 0"/><path d="M40 630 q26 -22 52 0 t52 0 t52 0 t52 0 t52 0 t52 0 t52 0 t52 0"/></g>`,
+ mount:c=>`<g fill="${c}" opacity=".28"><polygon points="0,700 0,600 80,540 150,590 240,510 330,600 420,530 500,590 500,700"/></g><g fill="${c}" opacity=".18"><polygon points="0,700 0,640 120,580 220,640 340,570 500,650 500,700"/></g>`,
+ stars:c=>`<g fill="${c}">${Array.from({length:26},(_,i)=>`<circle cx="${(i*83)%480+10}" cy="${(i*137)%150+16+(i%2)*520}" r="${1+i%3*.7}"/>`).join('')}</g>`,
+ sun:c=>`<g fill="none" stroke="${c}" stroke-width="2"><circle cx="250" cy="84" r="26"/>${Array.from({length:12},(_,i)=>{const a=i/12*6.283;return `<line x1="${250+Math.cos(a)*34}" y1="${84+Math.sin(a)*34}" x2="${250+Math.cos(a)*46}" y2="${84+Math.sin(a)*46}"/>`}).join('')}</g>`};
+let iT=0,iAnim=true,iOrn=true,iLeft=false,iImg=null,iTxt=true,iRaf=0;
+$('tpl').innerHTML=TP.map((t,i)=>`<button type="button" data-i="${i}" aria-label="Stile ${t[0]}"><i style="background:${t[1]};color:${t[2]};font-family:${F[t[4]]}">G&amp;M</i><span>${i+1}. ${t[0]}</span></button>`).join('');
+function invite(flip){const t=TP[iT],v=id=>esc($(id).value),c=$('icard'),sz=+$('i-sz').value/100;
+  c.style.background=t[1];c.style.color=t[2];c.className='icard'+(iLeft?' left':'')+(flip?' flip':'');
+  const showT=!iImg||iTxt;
+  c.innerHTML=(iImg?`<img src="${iImg}" alt="Disegno caricato">`:'')+(iOrn&&!iImg?`<svg class="orn" viewBox="0 0 500 700" preserveAspectRatio="none" aria-hidden="true">${ORN[t[6]](t[3])}</svg>`:'')+(showT?`<div class="ey" style="font-family:${F[t[5]]};color:${t[3]}">${v('i-top')}</div><div class="nm" style="font-family:${F[t[4]]};font-size:clamp(${22*t[8]*sz}px,${10.5*t[8]*sz}vw,${46*t[8]*sz}px)">${v('i-a')}<br><span style="color:${t[3]};font-size:.6em">&amp;</span><br>${v('i-b')}</div><div class="ln" style="background:${t[3]}"></div><div class="tx" style="font-family:${F[t[5]]}">${v('i-msg')}</div><div class="dt" style="font-family:${F[t[4]]==F.gv||F[t[4]]==F.pa||F[t[4]]==F.da?F.co:F[t[4]]}">${v('i-d')}</div><div class="tx" style="font-family:${F[t[5]]}">${v('i-h')}<br>${v('i-p')}</div><div class="rs" style="font-family:${F[t[5]]};color:${t[3]}">${v('i-r')}</div>`:'')+'<canvas aria-hidden="true"></canvas>';
+  [...$('tpl').children].forEach((b,i)=>b.classList.toggle('on',i===iT));$('i-name').textContent=`Stile ${iT+1} di ${TP.length}: ${t[0]}. Animazione: ${{petals:'petali',waves:'onde',sparkle:'scintille',stars:'stelle',leaves:'foglie',none:'nessuna',fireflies:'lucciole',bubbles:'bollicine',confetti:'coriandoli',snow:'fiocchi',hearts:'cuori'}[t[7]]}.`;fxCard()}
+function fxCard(){cancelAnimationFrame(iRaf);const t=TP[iT],k=t[7],cv=$('icard').querySelector('canvas');if(!cv||RM||!iAnim||k==='none')return;const x=cv.getContext('2d'),r={};cv.width=cv.offsetWidth;cv.height=cv.offsetHeight;const W=cv.width,H=cv.height,col=t[3];
+  const n={petals:16,leaves:14,sparkle:26,stars:40,fireflies:18,bubbles:22,confetti:30,snow:36,hearts:12,waves:4}[k];const P=Array.from({length:n},(_,i)=>({x:Math.random()*W,y:Math.random()*H,s:2+Math.random()*4,a:Math.random()*6.28,v:.3+Math.random()*.7,i}));let T=0;
+  (function tk(){T+=.016;x.clearRect(0,0,W,H);for(const p of P){x.save();
+    if(k==='petals'||k==='leaves'||k==='confetti'){p.y+=p.v;p.a+=.02;p.x+=Math.sin(p.a)*.6;if(p.y>H+8){p.y=-8;p.x=Math.random()*W}x.translate(p.x,p.y);x.rotate(p.a);x.globalAlpha=.75;x.fillStyle=k==='confetti'?['#c24a72','#e3c88f','#1f5560','#8fb09a'][p.i%4]:k==='leaves'?col:['#f6c9d6',col,'#fff0f3'][p.i%3];x.beginPath();if(k==='confetti')x.rect(-p.s,-p.s/2,p.s*2,p.s);else x.ellipse(0,0,p.s*1.5,p.s*.7,0,0,7);x.fill()}
+    else if(k==='sparkle'||k==='stars'){const al=.5+.5*Math.sin(T*(1+p.v*2)+p.a*3);x.globalAlpha=al*.9;x.fillStyle=col;x.translate(p.x,k==='stars'?p.y:p.y);const s=p.s*(k==='stars'?.5:.9);x.beginPath();x.moveTo(0,-s*2);x.lineTo(s*.5,-s*.5);x.lineTo(s*2,0);x.lineTo(s*.5,s*.5);x.lineTo(0,s*2);x.lineTo(-s*.5,s*.5);x.lineTo(-s*2,0);x.lineTo(-s*.5,-s*.5);x.fill()}
+    else if(k==='fireflies'){p.x+=Math.cos(p.a+T*p.v)*.5;p.y+=Math.sin(p.a*2+T*p.v)*.4;const al=.4+.6*Math.sin(T*2+p.a);x.globalAlpha=al;x.fillStyle='#ffe9a6';x.shadowColor='#ffe9a6';x.shadowBlur=10;x.beginPath();x.arc(p.x,p.y,p.s*.5,0,7);x.fill()}
+    else if(k==='bubbles'){p.y-=p.v;p.x+=Math.sin(T+p.a)*.3;if(p.y<-8){p.y=H+8;p.x=Math.random()*W}x.globalAlpha=.55;x.strokeStyle=col;x.lineWidth=1.2;x.beginPath();x.arc(p.x,p.y,p.s,0,7);x.stroke()}
+    else if(k==='snow'){p.y+=p.v*.7;p.x+=Math.sin(T+p.a)*.4;if(p.y>H+4){p.y=-4;p.x=Math.random()*W}x.globalAlpha=.8;x.fillStyle='#fff';x.beginPath();x.arc(p.x,p.y,p.s*.45,0,7);x.fill()}
+    else if(k==='hearts'){p.y-=p.v*.6;if(p.y<-12){p.y=H+12;p.x=Math.random()*W}x.translate(p.x,p.y);x.scale(p.s/5,p.s/5);x.globalAlpha=.6;x.fillStyle=col;x.beginPath();x.moveTo(0,4);x.bezierCurveTo(-10,-4,-5,-12,0,-6);x.bezierCurveTo(5,-12,10,-4,0,4);x.fill()}
+    else if(k==='waves'){x.globalAlpha=.35;x.strokeStyle=col;x.lineWidth=1.5;x.beginPath();const y0=H*(.78+p.i*.05);for(let q=0;q<=W;q+=8)x.lineTo(q,y0+Math.sin(q*.03+T*(1+p.i*.3)+p.i)*5);x.stroke()}
+    x.restore()}iRaf=requestAnimationFrame(tk)})()}
+$('tpl').addEventListener('click',e=>{const b=e.target.closest('button');if(b){iT=+b.dataset.i;invite(true)}});
+['i-a','i-b','i-top','i-msg','i-d','i-h','i-p','i-r','i-sz'].forEach(id=>$(id).addEventListener('input',()=>invite()));
+const tg=(id,fn)=>$(id).addEventListener('click',e=>{const v=fn();if(e.currentTarget.hasAttribute('aria-pressed'))e.currentTarget.setAttribute('aria-pressed',String(v));invite()});
+tg('i-anim',()=>iAnim=!iAnim);tg('i-orn',()=>iOrn=!iOrn);tg('i-txt',()=>iTxt=!iTxt);
+$('i-al').addEventListener('click',e=>{iLeft=!iLeft;e.currentTarget.textContent=iLeft?'Allinea al centro':'Allinea a sinistra';invite()});
+$('i-play').addEventListener('click',()=>invite(true));
+$('i-up').addEventListener('change',e=>{const fl=e.target.files&&e.target.files[0];if(!fl)return;iImg=URL.createObjectURL(fl);invite(true)});
+$('i-rm').addEventListener('click',()=>{iImg=null;$('i-up').value='';invite()});
+$('r-l').innerHTML=all().map(s=>`<option value="${esc(s.n)}">`).join('');
+$('rv').addEventListener('submit',e=>{e.preventDefault();const nm=$('r-n').value.trim().toLowerCase(),o=$('rv-out');let hit=null;D.tables.forEach((t,i)=>t.seats.forEach((s,k)=>{if(s.n.toLowerCase()===nm)hit={t,i,s}}));
+  if(!hit){o.textContent='Non trovo questo nome nella lista degli invitati. Scrivilo come compare sull\'invito, nome e cognome.';return}
+  const st=+document.querySelector('input[name=rp]:checked').value;hit.s.st=st;RS[hit.s.n]={st,menu:$('r-menu').value,bus:$('r-bus').value,al:$('r-al').value.trim(),ms:$('r-ms').value.trim(),at:new Date().toLocaleString('it-CH',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})};
+  sbSend(hit.s.n,RS[hit.s.n]);rsvp();plan();show(hit.i,hit.s.n);o.textContent=st===0?`Grazie ${hit.s.n.split(' ')[0]}! Ti aspettiamo al tavolo ${hit.t.name}.`:st===1?'Grazie, risposta registrata. Facci sapere appena puoi.':'Ci dispiace, ci mancherai. Risposta registrata.';if(st===0)burst(.5,.5);e.target.reset()});
+invite();
+
+/* ---------- dashboard ---------- */
+let unlocked=false;
+function dash(){if(!unlocked||!$('dk'))return;const a=all(),c=[0,1,2].map(v=>a.filter(s=>s.st===v).length);
+  const ptot=SUP.reduce((s,x)=>s+x[1],0),paid=SUP.reduce((s,x)=>s+Math.round(x[1]*.3)*x[3]+(x[1]-Math.round(x[1]*.3))*x[4],0);
+  const ckN=CK.reduce((s,g)=>s+g[1].length,0),ckD=Object.values(ckS).filter(Boolean).length,rs=Object.entries(RS);
+  $('dk').innerHTML=[[c[0],'Confermati'],[c[1],'In attesa'],[c[2],'Assenti'],[c[0]+2,'Coperti certi, sposi compresi'],[Math.round(c[0])+'%','Tasso di conferma'],[$('s-tot').dataset.v?f(+$('s-tot').dataset.v):$('s-tot').textContent,'Preventivo attuale, CHF'],[Math.round(paid/ptot*100)+'%','Pagato ai fornitori'],[Math.round(ckD/ckN*100)+'%','Checklist completata'],[$('h-days').textContent,'Giorni al matrimonio'],[rs.length,'Risposte dagli inviti']].map(k=>`<div><b class="num">${k[0]}</b><span>${k[1]}</span></div>`).join('');
+  $('sem').innerHTML=D.tables.map((t,i)=>{const ok=t.seats.filter(s=>s.st===0).length;return `<div><i class="${ok===10?'g':'r'}"></i><span><b>${i+1}. ${t.name}</b><br>${ok}/10 confermati</span></div>`}).join('');
+  $('road').innerHTML=CK.map((g,i)=>{const d=g[1].filter((_,j)=>ckS[i+'-'+j]).length,cl=d===g[1].length?'d':d?'p':'';return `<div class="${cl}" style="--pc:${d/g[1].length*100}%"><b>${g[0]}</b>${d}/${g[1].length} attività</div>`}).join('');
+  $('dp-bar').style.width=(paid/ptot*100)+'%';$('dp-t').textContent=`CHF ${f(paid)} pagati su CHF ${f(ptot)}. Restano CHF ${f(ptot-paid)}.`;
+  const sn=Object.values(sent);$('dq-t').textContent=`${selS.size} fornitori selezionati, ${sn.filter(v=>v>=1).length} richieste inviate, ${sn.filter(v=>v===2).length} risposte ricevute, ${Q.filter(q=>!q[4]).length} offerte reali nel confronto.`;
+  const cnt=(k,v)=>rs.filter(([,r])=>r.st===0&&r[k]===v).length;
+  $('dn-t').textContent=`Dalle risposte: ${cnt('menu','Vegetariano')} vegetariani, ${cnt('menu','Vegano')} vegani, ${cnt('menu','Bimbi')} menu bimbi, ${cnt('bus','Salgo a Locarno')} in navetta da Locarno, ${cnt('bus','Salgo a Minusio')} da Minusio, ${rs.filter(([,r])=>r.al).length} con allergie o esigenze scritte. Dalla lista iniziale: ${a.filter(s=>s.x).length} note per catering e sala.`;
+  const red=D.tables.filter(t=>!t.seats.every(s=>s.st===0)).map(t=>t.name),todo=[];
+  if(c[1])todo.push(`Sollecitare ${c[1]} invitati ancora in attesa.`);if(c[2])todo.push(`Riassegnare ${c[2]} posti liberi e avvisare il catering.`);if(red.length)todo.push(`Tavoli con luce rossa: ${red.join(', ')}.`);
+  const nx=CK.findIndex((g,i)=>g[1].some((_,j)=>!ckS[i+'-'+j]));if(nx>=0)todo.push(`Prossima tappa: ${CK[nx][0].toLowerCase()}, ${CK[nx][1].filter((_,j)=>!ckS[nx+'-'+j])[0].toLowerCase()}.`);
+  const due=SUP.filter(x=>!x[3]).length;if(due)todo.push(`${due} acconti ancora da versare.`);
+  $('dtodo').innerHTML=todo.map(t=>`<li>${t}</li>`).join('')||'<li>Niente in sospeso.</li>';
+  $('dt').innerHTML=rs.length?'<tr><th>Invitato</th><th>Tavolo</th><th>Risposta</th><th>Menu</th><th>Navetta</th><th>Esigenze e messaggio</th><th>Quando</th></tr>'+rs.reverse().map(([n,r])=>{const s=a.find(q=>q.n===n);return `<tr><td>${esc(n)}</td><td>${s?D.tables[s.t].name:''}</td><td><span class="lv ${['b','m','a'][r.st]||'m'}">${ST[r.st]||''}</span></td><td>${r.st===0?esc(r.menu||''):''}</td><td>${r.st===0?esc(r.bus||''):''}</td><td>${esc([r.al,r.ms].filter(Boolean).join(' · '))}</td><td>${esc(r.at||'')}</td></tr>`}).join(''):'<tr><td>Nessuna risposta dagli inviti. Compila "Rispondi all\'invito" oppure usa "Simula dieci risposte".</td></tr>'}
+function tryUnlock(){const L=$('lock');if($('code').value.trim()==='2027'){L.classList.add('ok');$('lock-out').textContent='Codice corretto.';setTimeout(()=>{unlocked=true;L.hidden=true;$('dash-in').hidden=false;dash();burst(.5,.4)},RM?0:700)}else{L.classList.remove('no');void L.offsetWidth;L.classList.add('no');$('lock-out').textContent='Codice errato. Suggerimento: è l\'anno del matrimonio.'}}
+$('unlock').addEventListener('click',tryUnlock);$('code').addEventListener('keydown',e=>{if(e.key==='Enter')tryUnlock()});
+$('d-lock').addEventListener('click',()=>{unlocked=false;$('dash-in').hidden=true;const L=$('lock');L.hidden=false;L.classList.remove('ok');$('code').value='';$('lock-out').textContent='Dashboard chiusa.'});
+$('d-sim').addEventListener('click',()=>{const pend=all().filter(s=>!RS[s.n]);for(let i=0;i<10&&pend.length;i++){const p=pend.splice(Math.floor(Math.random()*pend.length),1)[0],seat=D.tables[p.t].seats.find(s=>s.n===p.n),r=Math.random(),st=r<.8?0:r<.92?1:2;seat.st=st;RS[p.n]={st,menu:['Classico','Classico','Classico','Vegetariano','Vegano'][Math.floor(Math.random()*5)],bus:['Non mi serve','Salgo a Locarno','Salgo a Minusio'][Math.floor(Math.random()*3)],al:Math.random()<.15?'Senza glutine':'',ms:'Risposta simulata',at:new Date().toLocaleString('it-CH',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})}}rsvp();plan();show(cur)});
+$('d-rst').addEventListener('click',()=>{RS={};D.tables.forEach((t,i)=>t.seats.forEach((s,k)=>{const g=i*10+k;s.st=[17,58,93].includes(g)?2:g%11===5?1:0}));rsvp();plan();show(cur)});
+
+/* ---------- archivio condiviso ---------- */
+let cRef=null,cReady=false,cLast='',cTimer=0,cApplying=false,cBusy=false;
+const syncMsg=t=>document.querySelectorAll('.sync').forEach(e=>e.textContent=t);
+function cState(){const st={};all().forEach(s=>st[s.n]=s.st);return{st,rs:RS}}
+function cloudPush(){if(!cRef||!cReady||cApplying)return;clearTimeout(cTimer);cTimer=setTimeout(async()=>{if(cBusy){cloudPush();return}const o=cState(),j=JSON.stringify(o);if(j===cLast)return;cBusy=true;try{await cRef.set({st:o.st,rs:o.rs,at:new Date().toISOString()});cLast=j;syncMsg('Risposte sincronizzate con l\'archivio condiviso: le ritrovi sugli altri tuoi dispositivi.')}catch(e){syncMsg(e&&e.code==='invalid_argument'?'Qui puoi solo leggere: le modifiche restano su questo dispositivo.':'Archivio condiviso non raggiungibile: le modifiche restano su questo dispositivo.')}cBusy=false},700)}
+(async()=>{try{if(!window.claude||!window.claude.use)return;const db=await window.claude.use('db');if(!db)return;cRef=db.doc('wedding/state');
+  const tm=setTimeout(()=>syncMsg('Archivio condiviso non ancora raggiungibile: per ora valgono i dati di questo dispositivo.'),10000);
+  cRef.onSnapshot(sn=>{if(sn.metadata.hasPendingWrites)return;if(!sn.metadata.fromCache)clearTimeout(tm);
+    if(sn.exists){const d=sn.data()||{},j=JSON.stringify({st:d.st||{},rs:d.rs||{}});if(j!==cLast){cLast=j;cApplying=true;const st=d.st||{};D.tables.forEach(t=>t.seats.forEach(s=>{const v=st[s.n];if(v===0||v===1||v===2)s.st=v}));RS={};Object.entries(d.rs||{}).forEach(([n,r])=>{if(r&&typeof r==='object')RS[n]={st:[0,1,2].includes(r.st)?r.st:1,menu:String(r.menu||''),bus:String(r.bus||''),al:String(r.al||''),ms:String(r.ms||''),at:String(r.at||'')}});rsvp();plan();show(cur);cApplying=false}}
+    if(!sn.metadata.fromCache){const first=!cReady;cReady=true;syncMsg('Archivio condiviso attivo: le risposte si sincronizzano tra i tuoi dispositivi.');if(first&&!sn.exists)cloudPush()}},
+   e=>{clearTimeout(tm);cRef=null;syncMsg('Archivio condiviso non disponibile: le risposte restano su questo dispositivo.')})}catch(e){}})();
+
+/* ---------- Supabase: risposte degli invitati reali (solo fuori da Claude, per esempio su GitHub Pages) ---------- */
+const SB={url:'',key:''}; // da compilare: indirizzo del progetto e chiave pubblica "anon"
+const sbOn=()=>SB.url&&SB.key&&!(window.claude&&window.claude.use);
+const sbH=()=>({'apikey':SB.key,'Authorization':'Bearer '+SB.key,'Content-Type':'application/json'});
+async function sbSend(guest,r){if(!sbOn())return;try{const rs=await fetch(SB.url+'/rest/v1/rsvp',{method:'POST',headers:{...sbH(),'Prefer':'return=minimal'},body:JSON.stringify({guest,status:r.st,menu:r.menu,bus:r.bus,allergies:r.al,message:r.ms})});syncMsg(rs.ok?'Risposta inviata agli sposi.':'Risposta salvata qui, ma non inviata al database. Riprova più tardi.')}catch(e){syncMsg('Risposta salvata qui, ma non inviata: controlla la connessione e riprova.')}}
+if(sbOn()){$('sb-box').hidden=false;syncMsg('Le risposte vengono inviate al database degli sposi.');
+  $('sb-load').addEventListener('click',async()=>{const o=$('sb-out');o.textContent='Carico le risposte...';try{const rs=await fetch(SB.url+'/rest/v1/rpc/rsvp_list',{method:'POST',headers:sbH(),body:JSON.stringify({p_code:$('sb-code').value})});if(!rs.ok)throw 0;const rows=await rs.json();if(!rows.length){o.textContent='Nessuna risposta trovata: codice errato oppure nessun invitato ha ancora risposto.';return}
+    rows.forEach(w=>{const n=String(w.guest||''),st=[0,1,2].includes(w.status)?w.status:1;RS[n]={st,menu:String(w.menu||''),bus:String(w.bus||''),al:String(w.allergies||''),ms:String(w.message||''),at:new Date(w.created_at).toLocaleString('it-CH',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})};D.tables.forEach(t=>t.seats.forEach(s=>{if(s.n.toLowerCase()===n.toLowerCase())s.st=st}))});
+    rsvp();plan();show(cur);o.textContent=`${rows.length} risposte caricate dal database.`}catch(e){o.textContent='Non riesco a leggere il database. Controlla il codice e la connessione, poi riprova.'}})}
 
 </script>
 </body>
