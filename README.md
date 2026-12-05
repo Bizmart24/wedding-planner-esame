@@ -13,7 +13,9 @@ Sposi, invitati, data, tenuta e orari sono di fantasia. I prezzi sono stime di m
 
 ## Totale d'esame
 
-CHF 52'883, pari a circa CHF 529 per invitato, su 102 coperti.
+CHF 51'481.95, pari a circa CHF 515 per invitato, su 102 coperti.
+
+Fotografia, video e musica sono preventivi reali dei fornitori, riprodotti nella cartella `assets`. I pacchetti foto sono in euro, convertiti a 0.9232 franchi per euro (cambio del 4 dicembre 2026).
 
 ## Pagina online
 
